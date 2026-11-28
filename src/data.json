@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-11-28T16:01",
+  "asOf": "2026-11-28T16:09",
   "asOfLabel": "28 November 2026, Europe/Berlin",
   "timezone": "Europe/Berlin",
   "stats": {
-    "completedCards": 101,
-    "openOnBoard": 25,
+    "completedCards": 103,
+    "openOnBoard": 23,
     "unflagged": 10,
-    "needsDecision": 5,
+    "needsDecision": 3,
     "crt": 10,
-    "publicCommits": 130
+    "publicCommits": 139
   },
   "weeks": [
     {
@@ -27,8 +27,8 @@
       "range": "23 Nov to 29 Nov 2026",
       "monday": "2026-11-23",
       "sunday": "2026-11-29",
-      "cards": 67,
-      "commits": 66,
+      "cards": 69,
+      "commits": 75,
       "inProgress": true
     }
   ],
@@ -90,8 +90,8 @@
     {
       "date": "2026-11-28",
       "label": "28.11",
-      "cards": 8,
-      "commits": 7
+      "cards": 10,
+      "commits": 16
     }
   ],
   "cards": [
@@ -1096,6 +1096,26 @@
       "fileOnly": false
     },
     {
+      "id": "SOC-06",
+      "repo": "social-feed-graphql",
+      "summary": "Persistence with Neon Postgres and Drizzle",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/pull/1",
+      "linkLabel": "PR #1",
+      "fileOnly": false
+    },
+    {
+      "id": "SOC-07",
+      "repo": "social-feed-graphql",
+      "summary": "Deploy the API on Render and the client on GitHub Pages",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/commit/ff79b86",
+      "linkLabel": "ff79b86",
+      "fileOnly": false
+    },
+    {
       "id": "SOC-08",
       "repo": "social-feed-graphql",
       "summary": "README, LEARN.md, architecture diagram",
@@ -1172,18 +1192,6 @@
       }
     ],
     "needsDecision": [
-      {
-        "id": "SOC-06",
-        "repo": "social-feed-graphql",
-        "size": "M",
-        "summary": "Persistence"
-      },
-      {
-        "id": "SOC-07",
-        "repo": "social-feed-graphql",
-        "size": "M",
-        "summary": "Deploy"
-      },
       {
         "id": "PF-07",
         "repo": "portfolio",
@@ -1347,16 +1355,6 @@
     ]
   },
   "openDecisions": [
-    {
-      "id": "SOC-06",
-      "title": "Pick a free database for social-feed-graphql",
-      "detail": "Needed before a real persistence layer. The in-memory store stays for tests."
-    },
-    {
-      "id": "SOC-07",
-      "title": "Go-ahead to create a Render free service",
-      "detail": "GraphQL server on Render free, client on GitHub Pages. Do not create the Render service until it is agreed. Best after SOC-06."
-    },
     {
       "id": "PF-04",
       "title": "Portfolio restyle",

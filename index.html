@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Weekly coding progress across Ali Ismail's public personal projects."
+    />
+    <script>
+      try {
+        var t = localStorage.getItem('progress.theme');
+        if (t !== 'khaki' && t !== 'graphite' && t !== 'midnight')
+          t = matchMedia('(prefers-color-scheme: dark)').matches ? 'graphite' : 'khaki';
+        document.documentElement.dataset.theme = t;
+        var m = localStorage.getItem('progress.motion') === 'animated';
+        document.documentElement.dataset.motion =
+          m && !matchMedia('(prefers-reduced-motion: reduce)').matches ? 'animated' : 'static';
+      } catch (e) {}
+    </script>
+    <title>Weekly coding progress</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

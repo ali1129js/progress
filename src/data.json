@@ -1,0 +1,1398 @@
+{
+  "asOf": "2026-11-28T16:01",
+  "asOfLabel": "28 November 2026, Europe/Berlin",
+  "timezone": "Europe/Berlin",
+  "stats": {
+    "completedCards": 101,
+    "openOnBoard": 25,
+    "unflagged": 10,
+    "needsDecision": 5,
+    "crt": 10,
+    "publicCommits": 130
+  },
+  "weeks": [
+    {
+      "id": "2026-W47",
+      "label": "Week 47",
+      "range": "16 Nov to 22 Nov 2026",
+      "monday": "2026-11-16",
+      "sunday": "2026-11-22",
+      "cards": 34,
+      "commits": 64,
+      "inProgress": false
+    },
+    {
+      "id": "2026-W48",
+      "label": "Week 48",
+      "range": "23 Nov to 29 Nov 2026",
+      "monday": "2026-11-23",
+      "sunday": "2026-11-29",
+      "cards": 67,
+      "commits": 66,
+      "inProgress": true
+    }
+  ],
+  "byDay": [
+    {
+      "date": "2026-11-19",
+      "label": "19.11",
+      "cards": 1,
+      "commits": 22
+    },
+    {
+      "date": "2026-11-20",
+      "label": "20.11",
+      "cards": 1,
+      "commits": 7
+    },
+    {
+      "date": "2026-11-21",
+      "label": "21.11",
+      "cards": 5,
+      "commits": 5
+    },
+    {
+      "date": "2026-11-22",
+      "label": "22.11",
+      "cards": 27,
+      "commits": 30
+    },
+    {
+      "date": "2026-11-23",
+      "label": "23.11",
+      "cards": 7,
+      "commits": 8
+    },
+    {
+      "date": "2026-11-24",
+      "label": "24.11",
+      "cards": 37,
+      "commits": 40
+    },
+    {
+      "date": "2026-11-25",
+      "label": "25.11",
+      "cards": 4,
+      "commits": 3
+    },
+    {
+      "date": "2026-11-26",
+      "label": "26.11",
+      "cards": 7,
+      "commits": 5
+    },
+    {
+      "date": "2026-11-27",
+      "label": "27.11",
+      "cards": 4,
+      "commits": 3
+    },
+    {
+      "date": "2026-11-28",
+      "label": "28.11",
+      "cards": 8,
+      "commits": 7
+    }
+  ],
+  "cards": [
+    {
+      "id": "TYP-01",
+      "repo": "speedtyping-app",
+      "summary": "Publish the already-committed English/German toggle",
+      "date": "2026-11-19",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/953598a",
+      "linkLabel": "953598a",
+      "fileOnly": true
+    },
+    {
+      "id": "OEE-01",
+      "repo": "oee-dashboard-demo",
+      "summary": "Linienübersicht: data model for three fictional lines",
+      "date": "2026-11-20",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/e22be2c",
+      "linkLabel": "e22be2c",
+      "fileOnly": true
+    },
+    {
+      "id": "CK-01",
+      "repo": "contact-keeper",
+      "summary": "Confirm before delete",
+      "date": "2026-11-21",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/d10f895",
+      "linkLabel": "d10f895",
+      "fileOnly": true
+    },
+    {
+      "id": "ISS-01",
+      "repo": "issuetracker-app",
+      "summary": "README live link and current screenshots",
+      "date": "2026-11-21",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/919a732",
+      "linkLabel": "919a732",
+      "fileOnly": true
+    },
+    {
+      "id": "OEE-02",
+      "repo": "oee-dashboard-demo",
+      "summary": "Linienübersicht page",
+      "date": "2026-11-21",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/ae32963",
+      "linkLabel": "ae32963",
+      "fileOnly": true
+    },
+    {
+      "id": "QUIZ-01",
+      "repo": "quiz-app",
+      "summary": "Gloss themes and a motion toggle",
+      "date": "2026-11-21",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/quiz-app/commit/cf0d2c1",
+      "linkLabel": "cf0d2c1",
+      "fileOnly": true
+    },
+    {
+      "id": "TYP-03",
+      "repo": "speedtyping-app",
+      "summary": "History of recent tests, not only the best score",
+      "date": "2026-11-21",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/a949092",
+      "linkLabel": "a949092",
+      "fileOnly": true
+    },
+    {
+      "id": "APP-01",
+      "repo": "applicant-pipeline",
+      "summary": "Create repo and scaffold",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/6af3934",
+      "linkLabel": "6af3934",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-02",
+      "repo": "applicant-pipeline",
+      "summary": "Domain model and seeded data",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/1c920dc",
+      "linkLabel": "1c920dc",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-03",
+      "repo": "applicant-pipeline",
+      "summary": "Board view",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/2dccfd7",
+      "linkLabel": "2dccfd7",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-04",
+      "repo": "applicant-pipeline",
+      "summary": "Drag and drop plus keyboard moves",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/1449ae3",
+      "linkLabel": "1449ae3",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-05",
+      "repo": "applicant-pipeline",
+      "summary": "Persistence",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/4aeb937",
+      "linkLabel": "4aeb937",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-06",
+      "repo": "applicant-pipeline",
+      "summary": "Search, filters and sort",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/72db235",
+      "linkLabel": "72db235",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-07",
+      "repo": "applicant-pipeline",
+      "summary": "Applicant detail drawer",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/4bc7396",
+      "linkLabel": "4bc7396",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-08",
+      "repo": "applicant-pipeline",
+      "summary": "Pipeline stats",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/5087849",
+      "linkLabel": "5087849",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-09",
+      "repo": "applicant-pipeline",
+      "summary": "GitHub Pages deploy",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/fa480a8",
+      "linkLabel": "fa480a8",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-10",
+      "repo": "applicant-pipeline",
+      "summary": "README, LEARN.md, screenshots",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/ab6f8ea",
+      "linkLabel": "ab6f8ea",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-11",
+      "repo": "applicant-pipeline",
+      "summary": "Portfolio swap (PR #25, merged 22.11)",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": null,
+      "linkLabel": "PR #25",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-12",
+      "repo": "applicant-pipeline",
+      "summary": "Optional GraphQL mock layer",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/8de80e6",
+      "linkLabel": "8de80e6",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-03",
+      "repo": "buildrig-app",
+      "summary": "Compare two saved builds side by side",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/72495d8",
+      "linkLabel": "72495d8",
+      "fileOnly": true
+    },
+    {
+      "id": "EINB-01",
+      "repo": "einbuergerung-trainer",
+      "summary": "Move the theme to gloss and drop the old navy",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/b54a275",
+      "linkLabel": "b54a275",
+      "fileOnly": true
+    },
+    {
+      "id": "MOV-02",
+      "repo": "movie-recommender",
+      "summary": "Bookmarkable selection (query string)",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/4623a9f",
+      "linkLabel": "4623a9f",
+      "fileOnly": true
+    },
+    {
+      "id": "OEE-03",
+      "repo": "oee-dashboard-demo",
+      "summary": "Historie: seeded past shifts",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/1d7422c",
+      "linkLabel": "1d7422c",
+      "fileOnly": true
+    },
+    {
+      "id": "PLN-01",
+      "repo": "shift-planner-demo",
+      "summary": "Persist accepted cover assignments",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/2ad027d",
+      "linkLabel": "2ad027d",
+      "fileOnly": true
+    },
+    {
+      "id": "PLN-02",
+      "repo": "shift-planner-demo",
+      "summary": "README live link, drop stale status, add LEARN.md",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/c6d2e82",
+      "linkLabel": "c6d2e82",
+      "fileOnly": false
+    },
+    {
+      "id": "REC-01",
+      "repo": "rec-sys",
+      "summary": "Colour-separate MovieLens vs content-based results",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/rec-sys/commit/e161b02",
+      "linkLabel": "e161b02",
+      "fileOnly": false
+    },
+    {
+      "id": "REC-02",
+      "repo": "rec-sys",
+      "summary": "Add to my picks as a real button",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/rec-sys/commit/8af95d6",
+      "linkLabel": "8af95d6",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-01",
+      "repo": "subscription-checkout",
+      "summary": "Create repo and scaffold",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/4df3099",
+      "linkLabel": "4df3099",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-02",
+      "repo": "subscription-checkout",
+      "summary": "Pricing engine",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/b0cf1a8",
+      "linkLabel": "b0cf1a8",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-03",
+      "repo": "subscription-checkout",
+      "summary": "Step 1: plan selection",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/c22a4d9",
+      "linkLabel": "c22a4d9",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-04",
+      "repo": "subscription-checkout",
+      "summary": "Step 2: details form",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/0c55835",
+      "linkLabel": "0c55835",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-05",
+      "repo": "subscription-checkout",
+      "summary": "Step 3: payment",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/4fcbbdb",
+      "linkLabel": "4fcbbdb",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-06",
+      "repo": "subscription-checkout",
+      "summary": "Step 4: confirmation and wizard state",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/45e3ec0",
+      "linkLabel": "45e3ec0",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-03",
+      "repo": "WeatherReact",
+      "summary": "\"Use my location\"",
+      "date": "2026-11-22",
+      "week": "2026-W47",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/29dea43",
+      "linkLabel": "29dea43",
+      "fileOnly": true
+    },
+    {
+      "id": "LYR-01",
+      "repo": "lyricsfinder-app",
+      "summary": "Scaffold the rebuild and port search",
+      "date": "2026-11-23",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/d0935a8",
+      "linkLabel": "d0935a8",
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-02",
+      "repo": "lyricsfinder-app",
+      "summary": "Lyrics page, copy button, empty and instrumental states",
+      "date": "2026-11-23",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/d7954a3",
+      "linkLabel": "d7954a3",
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-03",
+      "repo": "lyricsfinder-app",
+      "summary": "Gloss, motion toggle, LEARN.md, README, screenshots",
+      "date": "2026-11-23",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/b7d84b6",
+      "linkLabel": "b7d84b6",
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-04",
+      "repo": "lyricsfinder-app",
+      "summary": "Deploy the rebuild to GitHub Pages",
+      "date": "2026-11-23",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/471bd95",
+      "linkLabel": "471bd95",
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-05",
+      "repo": "lyricsfinder-app",
+      "summary": "Recent searches and a compact results list",
+      "date": "2026-11-23",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/0fc6558",
+      "linkLabel": "0fc6558",
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-06",
+      "repo": "lyricsfinder-app",
+      "summary": "Optional synced-lyrics highlight",
+      "date": "2026-11-23",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/2a5d7a6",
+      "linkLabel": "2a5d7a6",
+      "fileOnly": false
+    },
+    {
+      "id": "SOC-01",
+      "repo": "social-feed-graphql",
+      "summary": "Create repo and monorepo scaffold",
+      "date": "2026-11-23",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/commit/02d7b10",
+      "linkLabel": "02d7b10",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-01",
+      "repo": "tictactoe-game",
+      "summary": "README live link and LEARN.md",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/b36e851b1e8718c55bd0da3953d29a9c3b60727d",
+      "linkLabel": "b36e851",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-04",
+      "repo": "tictactoe-game",
+      "summary": "Persist RPS history and the current model, with a clear-data action",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/20489d07eb13c08f14c0514986b64263361a95ac",
+      "linkLabel": "20489d0",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-02",
+      "repo": "buildrig-app",
+      "summary": "LEARN.md",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/e5dc90ef8f9acc4e6bf6500f2647d531d17f8259",
+      "linkLabel": "e5dc90e",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-04",
+      "repo": "buildrig-app",
+      "summary": "Export and import a build as JSON",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/aee0e36e0dbdd871dee34c1a02e9ed0fc7bfc959",
+      "linkLabel": "aee0e36",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-02",
+      "repo": "contact-keeper",
+      "summary": "README live URL, demo login, LEARN.md",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/2be05730df1e381318f44e01b9b6e0b93b69d3c9",
+      "linkLabel": "2be0573",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-04",
+      "repo": "contact-keeper",
+      "summary": "`mailto:` and `tel:` links, with copy",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/a7c27f8d64396ab670985fe3d7a1cbd55cb364cf",
+      "linkLabel": "a7c27f8",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-07",
+      "repo": "contact-keeper",
+      "summary": "Show/hide password on login and register",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/d55740b35a746de9839e7a42ceccef283831f0f1",
+      "linkLabel": "d55740b",
+      "fileOnly": false
+    },
+    {
+      "id": "EINB-02",
+      "repo": "einbuergerung-trainer",
+      "summary": "Offline cache for questions and images",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/a4afbb9eacb346ee515a05d341bddf9afe650c71",
+      "linkLabel": "a4afbb9",
+      "fileOnly": false
+    },
+    {
+      "id": "EINB-03",
+      "repo": "einbuergerung-trainer",
+      "summary": "Remove the stale \"Explanation coming soon\" path",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/d3fa86685d3fc6f11cf0dbc2a44d45fe52f7529d",
+      "linkLabel": "d3fa866",
+      "fileOnly": false
+    },
+    {
+      "id": "EINB-04",
+      "repo": "einbuergerung-trainer",
+      "summary": "German UI language toggle",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/efbaecc9f80927301db32447aefefb9d7b4b0b66",
+      "linkLabel": "efbaecc",
+      "fileOnly": false
+    },
+    {
+      "id": "EINB-05",
+      "repo": "einbuergerung-trainer",
+      "summary": "Upgrade to React 19",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/d95cc79e196dfcd8cfb87fd047f9eaadafd55c0b",
+      "linkLabel": "d95cc79",
+      "fileOnly": false
+    },
+    {
+      "id": "EINB-06",
+      "repo": "einbuergerung-trainer",
+      "summary": "LEARN.md from the \"What I learned\" README section",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/8729ff27cefb4038d2f5c429ff47f2d444d7c4f1",
+      "linkLabel": "8729ff2",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-03",
+      "repo": "movie-recommender",
+      "summary": "LEARN.md",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/7880639b63861af8119cb37a935b212ce42eef8c",
+      "linkLabel": "7880639",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-06",
+      "repo": "movie-recommender",
+      "summary": "Remember picked films in `localStorage`",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/517ce336de81d456c69a45b6a314f7ce3a56ccbd",
+      "linkLabel": "517ce33",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-07",
+      "repo": "movie-recommender",
+      "summary": "Colour-separate the two result types",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/18512d7821417acd6a3a1f954c05f57554479bf5",
+      "linkLabel": "18512d7",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-08",
+      "repo": "movie-recommender",
+      "summary": "Make \"Add to my picks\" a real button",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/db1ff635a068e307719238ed1cde12a59f804fe6",
+      "linkLabel": "db1ff63",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-04",
+      "repo": "oee-dashboard-demo",
+      "summary": "Historie page",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/cd8811bc650e50371914b43bd3bd48a0181eafa9",
+      "linkLabel": "cd8811b",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-05",
+      "repo": "oee-dashboard-demo",
+      "summary": "README live link and current screenshots",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/ecf65afc48bf563cb7336feea26b5c7895089e4a",
+      "linkLabel": "ecf65af",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-06",
+      "repo": "oee-dashboard-demo",
+      "summary": "Einstellungen: seed, tempo default, Schichtziel",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/5db8792bcc0bdbbdca7adbde0696c6e0657a926d",
+      "linkLabel": "5db8792",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-07",
+      "repo": "oee-dashboard-demo",
+      "summary": "Spätschicht and Nachtschicht in the simulation",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/c73767e0668e080e8f0e7ee05744a1c2ac0c175c",
+      "linkLabel": "c73767e",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-08",
+      "repo": "oee-dashboard-demo",
+      "summary": "Upgrade the app to React 19",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/35b9955",
+      "linkLabel": "35b9955",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-09",
+      "repo": "oee-dashboard-demo",
+      "summary": "CSV export of the current shift",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/a9f43e76611c31a4eb24f7866381bd51256ada30",
+      "linkLabel": "a9f43e7",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-04",
+      "repo": "shift-planner-demo",
+      "summary": "Confirm before \"Demo zurücksetzen\"",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/368f5531595b3a1772620fc1f6a4dc8df4f7276a",
+      "linkLabel": "368f553",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-02",
+      "repo": "quiz-app",
+      "summary": "README screenshots and LEARN.md",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/quiz-app/commit/623b0b5590a3e64ce7b906a23c4bd3c38df209bf",
+      "linkLabel": "623b0b5",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-06",
+      "repo": "quiz-app",
+      "summary": "Resume an unfinished deck",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/quiz-app/commit/b6890c85e32f6ce4f740a69fcf2ceb8527b7d1c3",
+      "linkLabel": "b6890c8",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-01",
+      "repo": "schichtlohn-check",
+      "summary": "Gloss themes, drop the old navy",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/cefe9c8670d46c2e493a167e3c3bfb8ce21ecba1",
+      "linkLabel": "cefe9c8",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-03",
+      "repo": "schichtlohn-check",
+      "summary": "LEARN.md",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/8297253acdbd43c7df717692f5ef7731a4b7fcd1",
+      "linkLabel": "8297253",
+      "fileOnly": false
+    },
+    {
+      "id": "SOC-02",
+      "repo": "social-feed-graphql",
+      "summary": "Schema and resolvers with an in-memory store",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/commit/708752226ea72b1b9a0b0380fa5d14af36da2a12",
+      "linkLabel": "7087522",
+      "fileOnly": false
+    },
+    {
+      "id": "SOC-03",
+      "repo": "social-feed-graphql",
+      "summary": "Auth",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/commit/8df7dced16c7a5f557e40b240b52da83004272e1",
+      "linkLabel": "8df7dce",
+      "fileOnly": false
+    },
+    {
+      "id": "SOC-04",
+      "repo": "social-feed-graphql",
+      "summary": "Client feed",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/commit/c9ab2534b3a8ae51071ddfe66703b71eda5b5c9c",
+      "linkLabel": "c9ab253",
+      "fileOnly": false
+    },
+    {
+      "id": "SOC-05",
+      "repo": "social-feed-graphql",
+      "summary": "Pagination and optimistic updates",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/commit/ef43981f05a52ee493677024f22668494c41daa0",
+      "linkLabel": "ef43981",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-07",
+      "repo": "subscription-checkout",
+      "summary": "Pages deploy",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/8d188d039643a4b8d1324ef221c47a623f8f718d",
+      "linkLabel": "8d188d0",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-08",
+      "repo": "subscription-checkout",
+      "summary": "README, LEARN.md, screenshots",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/fb15cc57b47840b7f9d7220612ebe9ef04fe77db",
+      "linkLabel": "fb15cc5",
+      "fileOnly": false
+    },
+    {
+      "id": "TYP-02",
+      "repo": "speedtyping-app",
+      "summary": "README live link and current screenshots",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/44a0cba7f6b26e1dab1d0253f62431c703c602c0",
+      "linkLabel": "44a0cba",
+      "fileOnly": false
+    },
+    {
+      "id": "TYP-04",
+      "repo": "speedtyping-app",
+      "summary": "Custom text (paste your own passage)",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/e491d4b6adaad59bf85bdb522d8efc2c915f7fa0",
+      "linkLabel": "e491d4b",
+      "fileOnly": false
+    },
+    {
+      "id": "TYP-05",
+      "repo": "speedtyping-app",
+      "summary": "15-second and 120-second lengths",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/1c5036260696de95c03d8392ed6bd7e83e74acf1",
+      "linkLabel": "1c50362",
+      "fileOnly": false
+    },
+    {
+      "id": "TYP-06",
+      "repo": "speedtyping-app",
+      "summary": "LEARN.md section on the i18n and passage switch",
+      "date": "2026-11-24",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/16c90d4819b9261c56226eccbedfcdc005024b57",
+      "linkLabel": "16c90d4",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-01",
+      "repo": "movie-recommender",
+      "summary": "Gloss themes, remove High contrast, add motion toggle",
+      "date": "2026-11-25",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/b7b716f",
+      "linkLabel": "b7b716f",
+      "fileOnly": false
+    },
+    {
+      "id": "PF-02",
+      "repo": "portfolio",
+      "summary": "Featured screenshots for Einbürgerung and Schichtlohn-Check",
+      "date": "2026-11-25",
+      "week": "2026-W48",
+      "url": null,
+      "linkLabel": "PR #27",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-03",
+      "repo": "quiz-app",
+      "summary": "Practice of missed questions only, persisted",
+      "date": "2026-11-25",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/quiz-app/commit/afebbee",
+      "linkLabel": "afebbee",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-02",
+      "repo": "schichtlohn-check",
+      "summary": "Optional local holidays",
+      "date": "2026-11-25",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/e55b642",
+      "linkLabel": "e55b642",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-01",
+      "repo": "buildrig-app",
+      "summary": "Gloss themes, remove High contrast, add motion toggle",
+      "date": "2026-11-26",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/ffa1721",
+      "linkLabel": "ffa1721",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-04",
+      "repo": "movie-recommender",
+      "summary": "\"Open this recommendation as a new seed\" is already there; add a \"not interested\" hide",
+      "date": "2026-11-26",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/454f890",
+      "linkLabel": "454f890",
+      "fileOnly": false
+    },
+    {
+      "id": "PF-03",
+      "repo": "portfolio",
+      "summary": "Motion control, default static",
+      "date": "2026-11-26",
+      "week": "2026-W48",
+      "url": null,
+      "linkLabel": "PR #28",
+      "fileOnly": false
+    },
+    {
+      "id": "PF-08",
+      "repo": "portfolio",
+      "summary": "Upgrade Next.js to 16.4.5 (security release)",
+      "date": "2026-11-26",
+      "week": "2026-W48",
+      "url": null,
+      "linkLabel": "PR #29",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-04",
+      "repo": "quiz-app",
+      "summary": "A short Async / Promises deck",
+      "date": "2026-11-26",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/quiz-app/commit/066876c",
+      "linkLabel": "066876c",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-04",
+      "repo": "schichtlohn-check",
+      "summary": "Upgrade to React 19",
+      "date": "2026-11-26",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/8b74ae9",
+      "linkLabel": "8b74ae9",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-05",
+      "repo": "schichtlohn-check",
+      "summary": "Confirm the DATEV or Landwehr layout against a fictional fixture only",
+      "date": "2026-11-26",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/975584b",
+      "linkLabel": "975584b",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-05",
+      "repo": "buildrig-app",
+      "summary": "Price refresh with sources, only when prices have actually moved",
+      "date": "2026-11-27",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/02ad009",
+      "linkLabel": "02ad009",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-05",
+      "repo": "movie-recommender",
+      "summary": "Language / original-language filter",
+      "date": "2026-11-27",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/d1fd03d",
+      "linkLabel": "d1fd03d",
+      "fileOnly": false
+    },
+    {
+      "id": "PF-05",
+      "repo": "portfolio",
+      "summary": "Skip link and a pass over keyboard focus",
+      "date": "2026-11-27",
+      "week": "2026-W48",
+      "url": null,
+      "linkLabel": "PR #30",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-05",
+      "repo": "quiz-app",
+      "summary": "Enable the GitHub Actions Pages workflow",
+      "date": "2026-11-27",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/quiz-app/commit/3d5d456",
+      "linkLabel": "3d5d456",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-06",
+      "repo": "buildrig-app",
+      "summary": "Move deploy from the `gh-pages` npm package to GitHub Actions",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/3eb03ae8df808afe7fd4814efce955166ddbe7c6",
+      "linkLabel": "3eb03ae",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-03",
+      "repo": "contact-keeper",
+      "summary": "Gloss themes and a motion toggle",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/1022cc63b06c9fb07a29a8cfa7fd0155d3dfb9eb",
+      "linkLabel": "1022cc6",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-05",
+      "repo": "contact-keeper",
+      "summary": "Pagination or a virtualised list, plus a count",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/8bfe09342752da9b11e59dcb78ff0b45ce31302a",
+      "linkLabel": "8bfe093",
+      "fileOnly": false
+    },
+    {
+      "id": "PF-06",
+      "repo": "portfolio",
+      "summary": "Open Graph / social preview",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": null,
+      "linkLabel": "PR #31",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-03",
+      "repo": "shift-planner-demo",
+      "summary": "Gloss themes and a motion toggle",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/5a98edd05d9c218708d833b0a5414de4582967ff",
+      "linkLabel": "5a98edd",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-05",
+      "repo": "shift-planner-demo",
+      "summary": "Public holidays in the planner, not only in the domain",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/b8f923a13e233d3b80f9e7d5c14d2fe6b3e9346e",
+      "linkLabel": "b8f923a",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-06",
+      "repo": "shift-planner-demo",
+      "summary": "Export the current week",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/b8fbbc53406654fd818a8f070a23f488481d52ab",
+      "linkLabel": "b8fbbc5",
+      "fileOnly": false
+    },
+    {
+      "id": "SOC-08",
+      "repo": "social-feed-graphql",
+      "summary": "README, LEARN.md, architecture diagram",
+      "date": "2026-11-28",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/social-feed-graphql/commit/aeb69502c2f0c4a5803c7cf33b55b0bb108d40e8",
+      "linkLabel": "aeb6950",
+      "fileOnly": false
+    }
+  ],
+  "plans": {
+    "next": [
+      {
+        "id": "PF-04",
+        "repo": "portfolio",
+        "size": "M",
+        "summary": "Gloss restyle: Khaki / Graphite / Midnight, year badges on project cards, and wider hero See projects and Contact buttons. PR only."
+      },
+      {
+        "id": "PLN-07",
+        "repo": "shift-planner-demo",
+        "size": "M",
+        "summary": "Optional forward rotation"
+      },
+      {
+        "id": "PLN-08",
+        "repo": "shift-planner-demo",
+        "size": "M",
+        "summary": "JSON backup of absences and accepted covers"
+      },
+      {
+        "id": "CK-06",
+        "repo": "contact-keeper",
+        "size": "M",
+        "summary": "Export the user's contacts as JSON"
+      },
+      {
+        "id": "ARC-02",
+        "repo": "tictactoe-game",
+        "size": "M",
+        "summary": "Gloss themes and a motion toggle, keeping the existing High contrast option."
+      }
+    ],
+    "later": [
+      {
+        "id": "ARC-03",
+        "repo": "tictactoe-game",
+        "size": "M",
+        "summary": "Unlock a third, small, well-tested game: Connect Four with a depth-limited minimax"
+      },
+      {
+        "id": "ARC-05",
+        "repo": "tictactoe-game",
+        "size": "S",
+        "summary": "Enable the GitHub Actions Pages workflow"
+      },
+      {
+        "id": "ARC-06",
+        "repo": "tictactoe-game",
+        "size": "S",
+        "summary": "\"Play as O\" (AI moves first) in tic-tac-toe"
+      },
+      {
+        "id": "PLN-09",
+        "repo": "shift-planner-demo",
+        "size": "S",
+        "summary": "Mark holidays in the day tabs"
+      },
+      {
+        "id": "CK-08",
+        "repo": "contact-keeper",
+        "size": "S",
+        "summary": "Themed contact-list screenshots"
+      }
+    ],
+    "needsDecision": [
+      {
+        "id": "SOC-06",
+        "repo": "social-feed-graphql",
+        "size": "M",
+        "summary": "Persistence"
+      },
+      {
+        "id": "SOC-07",
+        "repo": "social-feed-graphql",
+        "size": "M",
+        "summary": "Deploy"
+      },
+      {
+        "id": "PF-07",
+        "repo": "portfolio",
+        "size": "S",
+        "summary": "Add the OEE dashboard as a card"
+      },
+      {
+        "id": "EINB-07",
+        "repo": "einbuergerung-trainer",
+        "size": "M",
+        "summary": "Another Bundesland pack"
+      },
+      {
+        "id": "SL-06",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Document-AI engine"
+      }
+    ],
+    "crt": [
+      {
+        "id": "CRT-01",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Create repo and scaffold with CI and leak-guard"
+      },
+      {
+        "id": "CRT-02",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Scenario data format, Zod schema and loader"
+      },
+      {
+        "id": "CRT-03",
+        "repo": "code-review-trainer",
+        "size": "L",
+        "summary": "First 10 scenarios from real repo bugs"
+      },
+      {
+        "id": "CRT-04",
+        "repo": "code-review-trainer",
+        "size": "L",
+        "summary": "Review UI: diff view, line marking, approve or reject"
+      },
+      {
+        "id": "CRT-05",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Explanation, fix step and scoring"
+      },
+      {
+        "id": "CRT-06",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Session report"
+      },
+      {
+        "id": "CRT-07",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Long-term weak-spot record with storage migration"
+      },
+      {
+        "id": "CRT-08",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Adaptive scenario picking"
+      },
+      {
+        "id": "CRT-09",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Levels and interview mode with a timer"
+      },
+      {
+        "id": "CRT-10",
+        "repo": "code-review-trainer",
+        "size": "M",
+        "summary": "Pages deploy, README and LEARN.md"
+      }
+    ],
+    "fileOnly": [
+      {
+        "id": "ISS-01b",
+        "repo": "issuetracker-app",
+        "needsDecision": false,
+        "summary": "390 px mobile screenshot in README"
+      },
+      {
+        "id": "ISS-02",
+        "repo": "issuetracker-app",
+        "needsDecision": false,
+        "summary": "JSON backup: export and import"
+      },
+      {
+        "id": "ISS-03",
+        "repo": "issuetracker-app",
+        "needsDecision": false,
+        "summary": "Sort control (status, newest, priority)"
+      },
+      {
+        "id": "ISS-04",
+        "repo": "issuetracker-app",
+        "needsDecision": false,
+        "summary": "`updatedAt` on create and edit"
+      },
+      {
+        "id": "ISS-05",
+        "repo": "issuetracker-app",
+        "needsDecision": false,
+        "summary": "Keyboard shortcut to start a new issue"
+      },
+      {
+        "id": "ISS-06",
+        "repo": "issuetracker-app",
+        "needsDecision": true,
+        "summary": "Schema and storage for optional Assigned and Due"
+      },
+      {
+        "id": "ISS-07",
+        "repo": "issuetracker-app",
+        "needsDecision": true,
+        "summary": "Form, list and overdue filter"
+      },
+      {
+        "id": "WX-01",
+        "repo": "WeatherReact",
+        "needsDecision": false,
+        "summary": "README live link and LEARN.md"
+      },
+      {
+        "id": "WX-02",
+        "repo": "WeatherReact",
+        "needsDecision": false,
+        "summary": "Gloss themes, remove High contrast, add motion toggle (Ali 25.11.2026: never high-contrast)"
+      },
+      {
+        "id": "WX-07",
+        "repo": "WeatherReact",
+        "needsDecision": true,
+        "summary": "Set the GitHub default branch to `master`"
+      },
+      {
+        "id": "WX-04",
+        "repo": "WeatherReact",
+        "needsDecision": false,
+        "summary": "Hourly strip for the selected day"
+      },
+      {
+        "id": "WX-05",
+        "repo": "WeatherReact",
+        "needsDecision": false,
+        "summary": "Precipitation and sunrise/sunset on the current card"
+      },
+      {
+        "id": "WX-06",
+        "repo": "WeatherReact",
+        "needsDecision": false,
+        "summary": "Remember a home city"
+      }
+    ]
+  },
+  "openDecisions": [
+    {
+      "id": "SOC-06",
+      "title": "Pick a free database for social-feed-graphql",
+      "detail": "Needed before a real persistence layer. The in-memory store stays for tests."
+    },
+    {
+      "id": "SOC-07",
+      "title": "Go-ahead to create a Render free service",
+      "detail": "GraphQL server on Render free, client on GitHub Pages. Do not create the Render service until it is agreed. Best after SOC-06."
+    },
+    {
+      "id": "PF-04",
+      "title": "Portfolio restyle",
+      "detail": "Gloss backgrounds (Khaki, Graphite, Midnight), year badges on project cards, and wider hero buttons. This is also the next unflagged board card, as a PR only."
+    },
+    {
+      "id": "PF-07",
+      "title": "Choose a slot for the OEE dashboard card",
+      "detail": "Featured and Rebuilt are both full. Swap one card, add a seventh Rebuilt card, or pick another slot."
+    },
+    {
+      "id": "SL-06",
+      "title": "Agree size and host for the Document-AI engine",
+      "detail": "About 264 MB of self-hosted model files. It may not fit a free Vercel plan. Do not start until size and host are agreed."
+    },
+    {
+      "id": "WX-07",
+      "title": "Set the WeatherReact default branch to master",
+      "detail": "The GitHub default is still gh-pages; the code is on master. speedtyping-app has the same default-branch pattern."
+    },
+    {
+      "id": "ISS-06",
+      "title": "Optional Assigned and Due fields on the Issue Tracker",
+      "detail": "ISS-06 and ISS-07 need a decision first. They are in the detailed backlog file, not on the board."
+    }
+  ],
+  "notes": [
+    "Week 48 (23 Nov to 29 Nov 2026) is still in progress as of 28 November 2026 (Europe/Berlin).",
+    "ISO weeks run Monday to Sunday in Europe/Berlin. Numbered cards start on 19 November 2026. Monday 16 to Wednesday 18 November (the first three days of week 47) have no numbered cards.",
+    "Some early completed cards are recorded from the detailed backlog file and are no longer on the project board: TYP-01, OEE-01, CK-01, ISS-01, OEE-02, QUIZ-01, TYP-03, BR-03, EINB-01, MOV-02, OEE-03, PLN-01, WX-03.",
+    "Some open follow-up cards for issuetracker-app and WeatherReact are in the detailed backlog file but not on the project board. The board is the source of truth for daily order.",
+    "19 November has 22 public cadence commits and only one numbered card (TYP-01). The extra commits are pre-card setup: TypeScript rebuilds, gloss themes and Pages workflows on oee-dashboard-demo, issuetracker-app and speedtyping-app.",
+    "20 November has Film Finder (rec-sys) publish commits. Numbered REC cards were added later, on 22 November. OEE-01 is the only numbered card dated 20 November.",
+    "Commit totals walk main, master and rebuild* as well as the default branch. WeatherReact and speedtyping-app still have gh-pages as the GitHub default, so a default-branch-only count would miss their work.",
+    "Portfolio work is listed by merged PR titles only. Links to that private repo, and unmerged private PRs, are omitted.",
+    "The code-review-trainer repo does not exist yet. CRT-01 would create it.",
+    "The APP-11 board title still says the portfolio swap was never merged. PR #25 was merged on 22 November, so this site uses that."
+  ]
+}

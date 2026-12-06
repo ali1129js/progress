@@ -18,6 +18,7 @@ const BLOCKED = [
   /\bimmigration\b/i,
   /naturalis[sz]ation/i,
   /time-sensitive answers/i,
+  /einb[uü]rgerung/i,
   /github\.com\/ali1129js\/portfolio-next/i,
   /github\.com\/users\/ali1129js\/projects\//i,
   /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i,

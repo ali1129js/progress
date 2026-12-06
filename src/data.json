@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-11-28T16:09",
-  "asOfLabel": "28 November 2026, Europe/Berlin",
+  "asOf": "2026-12-06T17:37",
+  "asOfLabel": "6 December 2026, Europe/Berlin",
   "timezone": "Europe/Berlin",
   "stats": {
-    "completedCards": 103,
-    "openOnBoard": 23,
-    "unflagged": 10,
-    "needsDecision": 3,
-    "crt": 10,
-    "publicCommits": 139
+    "completedCards": 130,
+    "openOnBoard": 13,
+    "unflagged": 8,
+    "needsDecision": 5,
+    "crt": 0,
+    "publicCommits": 170
   },
   "weeks": [
     {
@@ -17,8 +17,8 @@
       "range": "16 Nov to 22 Nov 2026",
       "monday": "2026-11-16",
       "sunday": "2026-11-22",
-      "cards": 34,
-      "commits": 64,
+      "cards": 33,
+      "commits": 63,
       "inProgress": false
     },
     {
@@ -27,8 +27,18 @@
       "range": "23 Nov to 29 Nov 2026",
       "monday": "2026-11-23",
       "sunday": "2026-11-29",
-      "cards": 69,
-      "commits": 75,
+      "cards": 70,
+      "commits": 76,
+      "inProgress": false
+    },
+    {
+      "id": "2026-W49",
+      "label": "Week 49",
+      "range": "30 Nov to 6 Dec 2026",
+      "monday": "2026-11-30",
+      "sunday": "2026-12-06",
+      "cards": 27,
+      "commits": 31,
       "inProgress": true
     }
   ],
@@ -54,8 +64,8 @@
     {
       "date": "2026-11-22",
       "label": "22.11",
-      "cards": 27,
-      "commits": 30
+      "cards": 26,
+      "commits": 29
     },
     {
       "date": "2026-11-23",
@@ -66,8 +76,8 @@
     {
       "date": "2026-11-24",
       "label": "24.11",
-      "cards": 37,
-      "commits": 40
+      "cards": 32,
+      "commits": 35
     },
     {
       "date": "2026-11-25",
@@ -92,6 +102,48 @@
       "label": "28.11",
       "cards": 10,
       "commits": 16
+    },
+    {
+      "date": "2026-11-29",
+      "label": "29.11",
+      "cards": 6,
+      "commits": 6
+    },
+    {
+      "date": "2026-11-30",
+      "label": "30.11",
+      "cards": 4,
+      "commits": 3
+    },
+    {
+      "date": "2026-12-01",
+      "label": "01.12",
+      "cards": 13,
+      "commits": 15
+    },
+    {
+      "date": "2026-12-02",
+      "label": "02.12",
+      "cards": 1,
+      "commits": 1
+    },
+    {
+      "date": "2026-12-04",
+      "label": "04.12",
+      "cards": 3,
+      "commits": 3
+    },
+    {
+      "date": "2026-12-05",
+      "label": "05.12",
+      "cards": 3,
+      "commits": 6
+    },
+    {
+      "date": "2026-12-06",
+      "label": "06.12",
+      "cards": 3,
+      "commits": 3
     }
   ],
   "cards": [
@@ -293,16 +345,6 @@
       "week": "2026-W47",
       "url": "https://github.com/ali1129js/buildrig-app/commit/72495d8",
       "linkLabel": "72495d8",
-      "fileOnly": true
-    },
-    {
-      "id": "EINB-01",
-      "repo": "einbuergerung-trainer",
-      "summary": "Move the theme to gloss and drop the old navy",
-      "date": "2026-11-22",
-      "week": "2026-W47",
-      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/b54a275",
-      "linkLabel": "b54a275",
       "fileOnly": true
     },
     {
@@ -576,56 +618,6 @@
       "fileOnly": false
     },
     {
-      "id": "EINB-02",
-      "repo": "einbuergerung-trainer",
-      "summary": "Offline cache for questions and images",
-      "date": "2026-11-24",
-      "week": "2026-W48",
-      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/a4afbb9eacb346ee515a05d341bddf9afe650c71",
-      "linkLabel": "a4afbb9",
-      "fileOnly": false
-    },
-    {
-      "id": "EINB-03",
-      "repo": "einbuergerung-trainer",
-      "summary": "Remove the stale \"Explanation coming soon\" path",
-      "date": "2026-11-24",
-      "week": "2026-W48",
-      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/d3fa86685d3fc6f11cf0dbc2a44d45fe52f7529d",
-      "linkLabel": "d3fa866",
-      "fileOnly": false
-    },
-    {
-      "id": "EINB-04",
-      "repo": "einbuergerung-trainer",
-      "summary": "German UI language toggle",
-      "date": "2026-11-24",
-      "week": "2026-W48",
-      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/efbaecc9f80927301db32447aefefb9d7b4b0b66",
-      "linkLabel": "efbaecc",
-      "fileOnly": false
-    },
-    {
-      "id": "EINB-05",
-      "repo": "einbuergerung-trainer",
-      "summary": "Upgrade to React 19",
-      "date": "2026-11-24",
-      "week": "2026-W48",
-      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/d95cc79e196dfcd8cfb87fd047f9eaadafd55c0b",
-      "linkLabel": "d95cc79",
-      "fileOnly": false
-    },
-    {
-      "id": "EINB-06",
-      "repo": "einbuergerung-trainer",
-      "summary": "LEARN.md from the \"What I learned\" README section",
-      "date": "2026-11-24",
-      "week": "2026-W48",
-      "url": "https://github.com/ali1129js/einbuergerung-trainer/commit/8729ff27cefb4038d2f5c429ff47f2d444d7c4f1",
-      "linkLabel": "8729ff2",
-      "fileOnly": false
-    },
-    {
       "id": "MOV-03",
       "repo": "movie-recommender",
       "summary": "LEARN.md",
@@ -888,7 +880,7 @@
     {
       "id": "PF-02",
       "repo": "portfolio",
-      "summary": "Featured screenshots for Einbürgerung and Schichtlohn-Check",
+      "summary": "Featured screenshots for live apps",
       "date": "2026-11-25",
       "week": "2026-W48",
       "url": null,
@@ -1124,71 +1116,389 @@
       "url": "https://github.com/ali1129js/social-feed-graphql/commit/aeb69502c2f0c4a5803c7cf33b55b0bb108d40e8",
       "linkLabel": "aeb6950",
       "fileOnly": false
+    },
+    {
+      "id": "ARC-02",
+      "repo": "tictactoe-game",
+      "summary": "Gloss themes and a motion toggle, keeping the existing High contrast option.",
+      "date": "2026-11-29",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/44f00f6a16a67b775e66b41c1453460661f9c9fa",
+      "linkLabel": "44f00f6",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-06",
+      "repo": "tictactoe-game",
+      "summary": "\"Play as O\" (AI moves first) in tic-tac-toe",
+      "date": "2026-11-29",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/9582da3f4fb6f4677a7126b9e7ac3ed447f61a86",
+      "linkLabel": "9582da3",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-06",
+      "repo": "contact-keeper",
+      "summary": "Export the user's contacts as JSON",
+      "date": "2026-11-29",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/c4272ff7a8e24feb4c7b358be3fb0a14c3bc67ee",
+      "linkLabel": "c4272ff",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-08",
+      "repo": "contact-keeper",
+      "summary": "Themed contact-list screenshots",
+      "date": "2026-11-29",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/fe5b7537c1484034cf7ef504c5cbfb55aa4e1c81",
+      "linkLabel": "fe5b753",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-07",
+      "repo": "shift-planner-demo",
+      "summary": "Optional forward rotation",
+      "date": "2026-11-29",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/d661457768931d8a1127f4c3fc20aa16dcae0824",
+      "linkLabel": "d661457",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-08",
+      "repo": "shift-planner-demo",
+      "summary": "JSON backup of absences and accepted covers",
+      "date": "2026-11-29",
+      "week": "2026-W48",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/9335e36d6a1d3079d355cbe4eeaa6492a9d11c89",
+      "linkLabel": "9335e36",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-07",
+      "repo": "tictactoe-game",
+      "summary": "Run axe and overflow e2e for the gloss themes",
+      "date": "2026-11-30",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/47083b637c1d8fe3a9b5a070738abee5f4590707",
+      "linkLabel": "47083b6",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-08",
+      "repo": "tictactoe-game",
+      "summary": "Land gloss themes on master (Pages branch)",
+      "date": "2026-11-30",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/b5889872e0a497c855873eb09a5fd95065a4d93d",
+      "linkLabel": "b588987",
+      "fileOnly": false
+    },
+    {
+      "id": "PF-04",
+      "repo": "portfolio",
+      "summary": "Gloss restyle: Khaki / Graphite / Midnight, year badges on project cards, and wider hero See projects and Contact buttons.",
+      "date": "2026-11-30",
+      "week": "2026-W49",
+      "url": null,
+      "linkLabel": "PR #32",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-09",
+      "repo": "shift-planner-demo",
+      "summary": "Mark holidays in the day tabs",
+      "date": "2026-11-30",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/7df08a6",
+      "linkLabel": "7df08a6",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-03",
+      "repo": "tictactoe-game",
+      "summary": "Unlock a third, small, well-tested game: Connect Four with a depth-limited minimax",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/c32587d",
+      "linkLabel": "c32587d",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-05",
+      "repo": "tictactoe-game",
+      "summary": "Enable the GitHub Actions Pages workflow",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/50c941e",
+      "linkLabel": "50c941e",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-01",
+      "repo": "code-review-trainer",
+      "summary": "Create repo and scaffold with CI and leak-guard",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/07398f0d2b03d095173db2e3c585e1e0bd324dce",
+      "linkLabel": "07398f0",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-02",
+      "repo": "code-review-trainer",
+      "summary": "Scenario data format, Zod schema and loader",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/e8ec02ca050552e0111fb38e1156fa7c3e7f4f6c",
+      "linkLabel": "e8ec02c",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-03",
+      "repo": "code-review-trainer",
+      "summary": "First 10 scenarios from real repo bugs",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/fb3325b29483fdf6f59bdd75f3331eca24b9a96e",
+      "linkLabel": "fb3325b",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-04",
+      "repo": "code-review-trainer",
+      "summary": "Review UI: diff view, line marking, approve or reject",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/403c3bc9d430284f929fe1539c4b60a46abb4015",
+      "linkLabel": "403c3bc",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-05",
+      "repo": "code-review-trainer",
+      "summary": "Explanation, fix step and scoring",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/1c3fffed7280840e6dbaa66a6ea7669c9da9fadc",
+      "linkLabel": "1c3fffe",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-06",
+      "repo": "code-review-trainer",
+      "summary": "Session report",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/0829cd656fd53392995151e79a4dac399b61e141",
+      "linkLabel": "0829cd6",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-07",
+      "repo": "code-review-trainer",
+      "summary": "Long-term weak-spot record with storage migration",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/5dd72be46078f92c5291b9417eba5b6b717176a3",
+      "linkLabel": "5dd72be",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-08",
+      "repo": "code-review-trainer",
+      "summary": "Adaptive scenario picking",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/0a3a3b52fbdfa5c5f5837dd0fa788a9e04d9033a",
+      "linkLabel": "0a3a3b5",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-09",
+      "repo": "code-review-trainer",
+      "summary": "Levels and interview mode with a timer",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/87135fe84cdff8b7fcf5da56a43e08fb6bcc5d7f",
+      "linkLabel": "87135fe",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-10",
+      "repo": "code-review-trainer",
+      "summary": "Pages deploy, README and LEARN.md",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/39c02a3a64a480e9aa8a3e33cc0eb4221c5462ab",
+      "linkLabel": "39c02a3",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-11",
+      "repo": "code-review-trainer",
+      "summary": "Run axe and overflow e2e for the gloss themes",
+      "date": "2026-12-01",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/564688c5ccd49cd14a02a9f1e7db10c54112e359",
+      "linkLabel": "564688c",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-01",
+      "repo": "council-of-eight",
+      "summary": "Scaffold with token layer, leak guard and CI",
+      "date": "2026-12-02",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/ea866d32e669887afbf962ddc5bd6f66d8fb933e",
+      "linkLabel": "ea866d3",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-02",
+      "repo": "council-of-eight",
+      "summary": "Council data file and Zod schema",
+      "date": "2026-12-04",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/b7bb170",
+      "linkLabel": "b7bb170",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-09",
+      "repo": "council-of-eight",
+      "summary": "Apply Ali's chosen universal theme through the token layer",
+      "date": "2026-12-04",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/6642be3",
+      "linkLabel": "6642be3",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-01",
+      "repo": "track-trainer",
+      "summary": "Initial repo and GitHub Pages deploy",
+      "date": "2026-12-04",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/track-trainer/commit/4be32bb",
+      "linkLabel": "4be32bb",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-03",
+      "repo": "council-of-eight",
+      "summary": "Answer schema and offline mock engine",
+      "date": "2026-12-05",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/a49b770",
+      "linkLabel": "a49b770",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-11",
+      "repo": "council-of-eight",
+      "summary": "Move CI actions off Node 20",
+      "date": "2026-12-05",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/c951bf9",
+      "linkLabel": "c951bf9",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-02",
+      "repo": "track-trainer",
+      "summary": "PWA offline mode",
+      "date": "2026-12-05",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/track-trainer/commit/47a8493",
+      "linkLabel": "47a8493",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-06",
+      "repo": "council-of-eight",
+      "summary": "\"Your context\" box and prompt rules",
+      "date": "2026-12-06",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/89b84ba",
+      "linkLabel": "89b84ba",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-06",
+      "repo": "track-trainer",
+      "summary": "Save quiz scores and progress locally, with migration",
+      "date": "2026-12-06",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/track-trainer/commit/9fe7779",
+      "linkLabel": "9fe7779",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-09",
+      "repo": "track-trainer",
+      "summary": "Tell the visitor when a new version is ready",
+      "date": "2026-12-06",
+      "week": "2026-W49",
+      "url": "https://github.com/ali1129js/track-trainer/commit/9ebe072",
+      "linkLabel": "9ebe072",
+      "fileOnly": false
     }
   ],
   "plans": {
     "next": [
       {
-        "id": "PF-04",
-        "repo": "portfolio",
-        "size": "M",
-        "summary": "Gloss restyle: Khaki / Graphite / Midnight, year badges on project cards, and wider hero See projects and Contact buttons. PR only."
+        "id": "CN-04",
+        "repo": "council-of-eight",
+        "size": "L",
+        "summary": "Card UI"
       },
       {
-        "id": "PLN-07",
-        "repo": "shift-planner-demo",
-        "size": "M",
-        "summary": "Optional forward rotation"
+        "id": "CN-07",
+        "repo": "council-of-eight",
+        "size": "S",
+        "summary": "e2e: axe and overflow in both themes"
       },
       {
-        "id": "PLN-08",
-        "repo": "shift-planner-demo",
-        "size": "M",
-        "summary": "JSON backup of absences and accepted covers"
+        "id": "CN-10",
+        "repo": "council-of-eight",
+        "size": "",
+        "summary": "Add Housel's birth year from a checked source"
       },
       {
-        "id": "CK-06",
-        "repo": "contact-keeper",
-        "size": "M",
-        "summary": "Export the user's contacts as JSON"
+        "id": "TT-03",
+        "repo": "track-trainer",
+        "size": "L",
+        "summary": "More animals (hare, squirrel, otter, red deer, birds)"
       },
       {
-        "id": "ARC-02",
-        "repo": "tictactoe-game",
+        "id": "TT-04",
+        "repo": "track-trainer",
         "size": "M",
-        "summary": "Gloss themes and a motion toggle, keeping the existing High contrast option."
+        "summary": "Print-size ruler and measure helper"
       }
     ],
     "later": [
       {
-        "id": "ARC-03",
-        "repo": "tictactoe-game",
+        "id": "TT-05",
+        "repo": "track-trainer",
         "size": "M",
-        "summary": "Unlock a third, small, well-tested game: Connect Four with a depth-limited minimax"
+        "summary": "Trail-pattern diagrams"
       },
       {
-        "id": "ARC-05",
-        "repo": "tictactoe-game",
-        "size": "S",
-        "summary": "Enable the GitHub Actions Pages workflow"
+        "id": "TT-07",
+        "repo": "track-trainer",
+        "size": "M",
+        "summary": "Accessibility pass"
       },
       {
-        "id": "ARC-06",
-        "repo": "tictactoe-game",
+        "id": "CN-12",
+        "repo": "council-of-eight",
         "size": "S",
-        "summary": "\"Play as O\" (AI moves first) in tic-tac-toe"
-      },
-      {
-        "id": "PLN-09",
-        "repo": "shift-planner-demo",
-        "size": "S",
-        "summary": "Mark holidays in the day tabs"
-      },
-      {
-        "id": "CK-08",
-        "repo": "contact-keeper",
-        "size": "S",
-        "summary": "Themed contact-list screenshots"
+        "summary": "Guardrail check on answers"
       }
     ],
     "needsDecision": [
@@ -1199,80 +1509,31 @@
         "summary": "Add the OEE dashboard as a card"
       },
       {
-        "id": "EINB-07",
-        "repo": "einbuergerung-trainer",
-        "size": "M",
-        "summary": "Another Bundesland pack"
-      },
-      {
         "id": "SL-06",
         "repo": "schichtlohn-check",
         "size": "M",
         "summary": "Document-AI engine"
+      },
+      {
+        "id": "CN-05",
+        "repo": "council-of-eight",
+        "size": "M",
+        "summary": "Gemini serverless function"
+      },
+      {
+        "id": "CN-08",
+        "repo": "council-of-eight",
+        "size": "M",
+        "summary": "Vercel free deploy, README and LEARN.md"
+      },
+      {
+        "id": "TT-08",
+        "repo": "track-trainer",
+        "size": "L",
+        "summary": "Photo recognition (needs a model or API)"
       }
     ],
-    "crt": [
-      {
-        "id": "CRT-01",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Create repo and scaffold with CI and leak-guard"
-      },
-      {
-        "id": "CRT-02",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Scenario data format, Zod schema and loader"
-      },
-      {
-        "id": "CRT-03",
-        "repo": "code-review-trainer",
-        "size": "L",
-        "summary": "First 10 scenarios from real repo bugs"
-      },
-      {
-        "id": "CRT-04",
-        "repo": "code-review-trainer",
-        "size": "L",
-        "summary": "Review UI: diff view, line marking, approve or reject"
-      },
-      {
-        "id": "CRT-05",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Explanation, fix step and scoring"
-      },
-      {
-        "id": "CRT-06",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Session report"
-      },
-      {
-        "id": "CRT-07",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Long-term weak-spot record with storage migration"
-      },
-      {
-        "id": "CRT-08",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Adaptive scenario picking"
-      },
-      {
-        "id": "CRT-09",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Levels and interview mode with a timer"
-      },
-      {
-        "id": "CRT-10",
-        "repo": "code-review-trainer",
-        "size": "M",
-        "summary": "Pages deploy, README and LEARN.md"
-      }
-    ],
+    "crt": [],
     "fileOnly": [
       {
         "id": "ISS-01b",
@@ -1356,11 +1617,6 @@
   },
   "openDecisions": [
     {
-      "id": "PF-04",
-      "title": "Portfolio restyle",
-      "detail": "Gloss backgrounds (Khaki, Graphite, Midnight), year badges on project cards, and wider hero buttons. This is also the next unflagged board card, as a PR only."
-    },
-    {
       "id": "PF-07",
       "title": "Choose a slot for the OEE dashboard card",
       "detail": "Featured and Rebuilt are both full. Swap one card, add a seventh Rebuilt card, or pick another slot."
@@ -1371,26 +1627,41 @@
       "detail": "About 264 MB of self-hosted model files. It may not fit a free Vercel plan. Do not start until size and host are agreed."
     },
     {
-      "id": "WX-07",
-      "title": "Set the WeatherReact default branch to master",
-      "detail": "The GitHub default is still gh-pages; the code is on master. speedtyping-app has the same default-branch pattern."
+      "id": "CN-05",
+      "title": "Go-ahead for a Gemini serverless function on council-of-eight",
+      "detail": "Would call an external model from a free-plan function. Do not start until this is agreed."
+    },
+    {
+      "id": "CN-08",
+      "title": "Go-ahead to deploy council-of-eight on a Vercel free plan",
+      "detail": "Includes the README and LEARN.md with the live link. Do not create the project until it is agreed."
+    },
+    {
+      "id": "TT-08",
+      "title": "Agree whether track-trainer should add photo recognition",
+      "detail": "Would need a model or an API, may have a cost, and would send a photo of a real place off the device."
     },
     {
       "id": "ISS-06",
       "title": "Optional Assigned and Due fields on the Issue Tracker",
       "detail": "ISS-06 and ISS-07 need a decision first. They are in the detailed backlog file, not on the board."
+    },
+    {
+      "id": "WX-07",
+      "title": "Set the WeatherReact default branch to master",
+      "detail": "The GitHub default is still gh-pages; the code is on master. speedtyping-app has the same default-branch pattern."
     }
   ],
   "notes": [
-    "Week 48 (23 Nov to 29 Nov 2026) is still in progress as of 28 November 2026 (Europe/Berlin).",
     "ISO weeks run Monday to Sunday in Europe/Berlin. Numbered cards start on 19 November 2026. Monday 16 to Wednesday 18 November (the first three days of week 47) have no numbered cards.",
-    "Some early completed cards are recorded from the detailed backlog file and are no longer on the project board: TYP-01, OEE-01, CK-01, ISS-01, OEE-02, QUIZ-01, TYP-03, BR-03, EINB-01, MOV-02, OEE-03, PLN-01, WX-03.",
+    "Some early completed cards are recorded from the detailed backlog file and are no longer on the project board: TYP-01, OEE-01, CK-01, ISS-01, OEE-02, QUIZ-01, TYP-03, BR-03, MOV-02, OEE-03, PLN-01, WX-03.",
     "Some open follow-up cards for issuetracker-app and WeatherReact are in the detailed backlog file but not on the project board. The board is the source of truth for daily order.",
     "19 November has 22 public cadence commits and only one numbered card (TYP-01). The extra commits are pre-card setup: TypeScript rebuilds, gloss themes and Pages workflows on oee-dashboard-demo, issuetracker-app and speedtyping-app.",
     "20 November has Film Finder (rec-sys) publish commits. Numbered REC cards were added later, on 22 November. OEE-01 is the only numbered card dated 20 November.",
     "Commit totals walk main, master and rebuild* as well as the default branch. WeatherReact and speedtyping-app still have gh-pages as the GitHub default, so a default-branch-only count would miss their work.",
-    "Portfolio work is listed by merged PR titles only. Links to that private repo, and unmerged private PRs, are omitted.",
-    "The code-review-trainer repo does not exist yet. CRT-01 would create it.",
+    "Portfolio work is listed by merged PR titles only. Links to that private repo, and unmerged private PRs, are omitted. After PF-04 (PR #32, 30 November), further merged portfolio PRs in this period are #33 Restyle the portfolio with holo light and dark themes (30 November), #34 Set the page and share titles to Ali Ismail (30 November), and #35 Apply the universal themes (Clay, Nordic, Gloss, Neon) with a theme picker (4 December).",
+    "track-trainer PR #9 (Add Beginner level as the default) was merged on 5 December. It is not a numbered board card.",
+    "ARC-05 (tictactoe-game Pages workflow) was closed on 1 December after confirming the workflow had been live since 30 October 2026; no further change was needed.",
     "The APP-11 board title still says the portfolio swap was never merged. PR #25 was merged on 22 November, so this site uses that."
   ]
 }

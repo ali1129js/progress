@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
+import type { KeyboardEvent } from 'react';
 import { ChartLegend, DayChart, WeekChart } from './components/Charts';
 import { ThemeToggle } from './components/ThemeToggle';
 import { data, type Card, type PlanItem } from './schema';
@@ -75,6 +76,24 @@ export function App() {
   );
   const fileOnlyCount = weekCards.filter((c) => c.fileOnly).length;
   const current = data.weeks.find((w) => w.inProgress);
+  const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({});
+  const tabWeeks = useMemo(() => [...data.weeks].reverse(), []);
+
+  // Roving tabindex: arrows, Home and End move focus and select, like the Game Arcade picker.
+  const onTabKeyDown = (event: KeyboardEvent<HTMLButtonElement>, index: number) => {
+    const last = tabWeeks.length - 1;
+    let next: number;
+    if (event.key === 'ArrowRight') next = index === last ? 0 : index + 1;
+    else if (event.key === 'ArrowLeft') next = index === 0 ? last : index - 1;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = last;
+    else return;
+    event.preventDefault();
+    const target = tabWeeks[next];
+    if (!target) return;
+    setWeekId(target.id);
+    tabRefs.current[target.id]?.focus();
+  };
 
   if (!week) {
     return <p>No week data.</p>;
@@ -158,20 +177,28 @@ export function App() {
         <section aria-labelledby="completed-heading">
           <h2 id="completed-heading">Completed cards</h2>
           <div className="week-switch" role="tablist" aria-label="ISO week">
-            {[...data.weeks].reverse().map((w) => (
+            {tabWeeks.map((w, index) => (
               <button
                 key={w.id}
+                ref={(el) => {
+                  tabRefs.current[w.id] = el;
+                }}
                 type="button"
                 role="tab"
+                id={'week-tab-' + w.id}
                 aria-selected={w.id === weekId}
+                aria-controls="week-panel"
+                tabIndex={w.id === weekId ? 0 : -1}
                 className={w.id === weekId ? 'is-active' : undefined}
                 onClick={() => setWeekId(w.id)}
+                onKeyDown={(event) => onTabKeyDown(event, index)}
               >
                 {w.label}
                 <span className="count">{w.cards}</span>
               </button>
             ))}
           </div>
+          <div role="tabpanel" id="week-panel" aria-labelledby={'week-tab-' + weekId}>
           <p className="quiet">
             {week.label} · {week.range}. {week.cards} cards, {week.commits} public commits.
             {fileOnlyCount > 0
@@ -205,6 +232,7 @@ export function App() {
                 ))}
               </tbody>
             </table>
+          </div>
           </div>
         </section>
 

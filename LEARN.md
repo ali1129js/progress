@@ -15,3 +15,9 @@ Contrast pairs are declared next to the hex tokens and tested against the CSS, s
 ## Charts without a chart library
 
 Two SVG figures (week columns, day lines) share one legend and the same two series colours. The marks use theme tokens that were checked for a 3:1 contrast against the paper and the cards, so the plot stays readable in Khaki as well as in Graphite and Midnight.
+
+## Formatting is checked in CI (PRG-02)
+
+Prettier is a dev dependency, with `.prettierrc.json` and the scripts `format` and `format:check`. The CI job in `deploy.yml` runs `npm run format:check` right after `npm ci`, so a file that drifts from the style fails CI instead of being noticed later.
+
+One choice matters here: the config sets `"singleQuote": true`. The contrast tests find the theme blocks in `src/index.css` by the text `[data-theme='graphite']`, and the no-flash test looks for `localStorage.getItem('progress.motion') === 'animated'` in `index.html`. With Prettier's default double quotes, those strings change and three tests fail, although the page itself works. Matching the quote style the code already used keeps the formatting change from touching what the tests read. Lesson: before formatting a whole repo, run the tests, because a test that reads source text as a string is sensitive to style changes.

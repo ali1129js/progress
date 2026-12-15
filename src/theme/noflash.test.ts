@@ -4,7 +4,10 @@ import { fileURLToPath } from 'node:url';
 import { MOTION_KEY, THEME_KEY } from './colors';
 import { effectiveMotion, resolveTheme } from './theme';
 
-const html = readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '../../index.html'), 'utf8');
+const html = readFileSync(
+  resolve(dirname(fileURLToPath(import.meta.url)), '../../index.html'),
+  'utf8',
+);
 
 describe('no-flash boot script', () => {
   it('uses the same storage keys as the app', () => {

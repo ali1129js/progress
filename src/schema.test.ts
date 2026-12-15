@@ -47,10 +47,18 @@ const siteDataSchema = z.object({
     }),
   ),
   plans: z.object({
-    next: z.array(z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() })),
-    later: z.array(z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() })),
-    needsDecision: z.array(z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() })),
-    crt: z.array(z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() })),
+    next: z.array(
+      z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() }),
+    ),
+    later: z.array(
+      z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() }),
+    ),
+    needsDecision: z.array(
+      z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() }),
+    ),
+    crt: z.array(
+      z.object({ id: z.string(), repo: z.string(), size: z.string(), summary: z.string() }),
+    ),
     fileOnly: z.array(
       z.object({
         id: z.string(),

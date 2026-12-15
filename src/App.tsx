@@ -70,10 +70,7 @@ export function App() {
   const newest = data.weeks[data.weeks.length - 1]?.id ?? '';
   const [weekId, setWeekId] = useState(newest);
   const week = data.weeks.find((w) => w.id === weekId) ?? data.weeks[data.weeks.length - 1];
-  const weekCards = useMemo(
-    () => data.cards.filter((c) => c.week === weekId),
-    [weekId],
-  );
+  const weekCards = useMemo(() => data.cards.filter((c) => c.week === weekId), [weekId]);
   const fileOnlyCount = weekCards.filter((c) => c.fileOnly).length;
   const current = data.weeks.find((w) => w.inProgress);
   const tabRefs = useRef<Record<string, HTMLButtonElement | null>>({});
@@ -122,9 +119,9 @@ export function App() {
 
       <main id="main">
         <p className="lead">
-          Completed backlog cards week by week, what is next, and the project decisions still
-          open. Snapshot as of {data.asOfLabel}. Refreshed when the public data file is rebuilt
-          and pushed.
+          Completed backlog cards week by week, what is next, and the project decisions still open.
+          Snapshot as of {data.asOfLabel}. Refreshed when the public data file is rebuilt and
+          pushed.
         </p>
 
         <section className="metrics" aria-label="Snapshot figures">
@@ -157,8 +154,8 @@ export function App() {
 
         {current ? (
           <p className="callout" role="note">
-            <strong>{current.label} is still open.</strong> It runs {current.range}. This site is
-            a snapshot, not a live board.
+            <strong>{current.label} is still open.</strong> It runs {current.range}. This site is a
+            snapshot, not a live board.
           </p>
         ) : null}
 
@@ -170,8 +167,8 @@ export function App() {
         <p className="quiet">
           Cards and commits are not one to one. Some cards took more than one commit, 19 and 20
           November have setup work that predates numbered cards, and a few dependency fixes are
-          included in the commit counts. Portfolio work is listed by merged PR titles, without
-          links to a private repo.
+          included in the commit counts. Portfolio work is listed by merged PR titles, without links
+          to a private repo.
         </p>
 
         <section aria-labelledby="completed-heading">
@@ -199,40 +196,40 @@ export function App() {
             ))}
           </div>
           <div role="tabpanel" id="week-panel" aria-labelledby={'week-tab-' + weekId}>
-          <p className="quiet">
-            {week.label} · {week.range}. {week.cards} cards, {week.commits} public commits.
-            {fileOnlyCount > 0
-              ? ' A * marks a card that is in the detailed backlog file but no longer on the board.'
-              : ''}
-          </p>
-          <div className="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Card</th>
-                  <th>Date</th>
-                  <th>Repo</th>
-                  <th>Summary</th>
-                  <th>Link</th>
-                </tr>
-              </thead>
-              <tbody>
-                {weekCards.map((card) => (
-                  <tr key={card.id}>
-                    <td>{card.fileOnly ? `${card.id} *` : card.id}</td>
-                    <td>{formatDate(card.date)}</td>
-                    <td>
-                      <RepoName repo={card.repo} />
-                    </td>
-                    <td>{card.summary}</td>
-                    <td>
-                      <LinkCell card={card} />
-                    </td>
+            <p className="quiet">
+              {week.label} · {week.range}. {week.cards} cards, {week.commits} public commits.
+              {fileOnlyCount > 0
+                ? ' A * marks a card that is in the detailed backlog file but no longer on the board.'
+                : ''}
+            </p>
+            <div className="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Card</th>
+                    <th>Date</th>
+                    <th>Repo</th>
+                    <th>Summary</th>
+                    <th>Link</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+                </thead>
+                <tbody>
+                  {weekCards.map((card) => (
+                    <tr key={card.id}>
+                      <td>{card.fileOnly ? `${card.id} *` : card.id}</td>
+                      <td>{formatDate(card.date)}</td>
+                      <td>
+                        <RepoName repo={card.repo} />
+                      </td>
+                      <td>{card.summary}</td>
+                      <td>
+                        <LinkCell card={card} />
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
 

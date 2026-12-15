@@ -24,7 +24,11 @@ export function WeekChart({ weeks }: { weeks: Week[] }) {
   return (
     <figure className="chart-card">
       <figcaption>Cards and commits by week</figcaption>
-      <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Completed cards and public commits per ISO week">
+      <svg
+        viewBox={`0 0 ${width} ${height}`}
+        role="img"
+        aria-label="Completed cards and public commits per ISO week"
+      >
         {Array.from({ length: ticks + 1 }, (_, i) => {
           const v = (max / ticks) * i;
           const y = pad.top + innerH - (v / max) * innerH;
@@ -88,7 +92,14 @@ export function DayChart({ days }: { days: DayPoint[] }) {
   const labelIdx = new Set(
     days
       .map((_, i) => i)
-      .filter((i) => i === 0 || i === days.length - 1 || days[i]?.label === '22.11' || days[i]?.label === '24.11' || days[i]?.label === '26.11'),
+      .filter(
+        (i) =>
+          i === 0 ||
+          i === days.length - 1 ||
+          days[i]?.label === '22.11' ||
+          days[i]?.label === '24.11' ||
+          days[i]?.label === '26.11',
+      ),
   );
 
   const path = (key: 'cards' | 'commits') =>
@@ -99,7 +110,11 @@ export function DayChart({ days }: { days: DayPoint[] }) {
   return (
     <figure className="chart-card">
       <figcaption>Cards and commits by day</figcaption>
-      <svg viewBox={`0 0 ${width} ${height}`} role="img" aria-label="Completed cards and public commits per day">
+      <svg
+        viewBox={`0 0 ${width} ${height}`}
+        role="img"
+        aria-label="Completed cards and public commits per day"
+      >
         {Array.from({ length: ticks + 1 }, (_, i) => {
           const v = (max / ticks) * i;
           const y = yAt(v);

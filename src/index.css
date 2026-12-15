@@ -64,7 +64,11 @@ body {
   font-size: 1.05rem;
   line-height: 1.55;
   background:
-    radial-gradient(1200px 500px at 10% -10%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%),
+    radial-gradient(
+      1200px 500px at 10% -10%,
+      color-mix(in srgb, var(--accent) 12%, transparent),
+      transparent 60%
+    ),
     var(--bg);
   color: var(--text);
 }

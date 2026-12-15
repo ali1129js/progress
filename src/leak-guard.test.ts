@@ -53,7 +53,7 @@ function walkDist(dir: string, acc: string[] = []): string[] {
 function findings(files: string[]): string[] {
   const hits: string[] = [];
   for (const file of files) {
-    let text = '';
+    let text: string;
     try {
       text = readFileSync(file, 'utf8');
     } catch {

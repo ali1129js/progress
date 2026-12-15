@@ -21,3 +21,9 @@ Two SVG figures (week columns, day lines) share one legend and the same two seri
 Prettier is a dev dependency, with `.prettierrc.json` and the scripts `format` and `format:check`. The CI job in `deploy.yml` runs `npm run format:check` right after `npm ci`, so a file that drifts from the style fails CI instead of being noticed later.
 
 One choice matters here: the config sets `"singleQuote": true`. The contrast tests find the theme blocks in `src/index.css` by the text `[data-theme='graphite']`, and the no-flash test looks for `localStorage.getItem('progress.motion') === 'animated'` in `index.html`. With Prettier's default double quotes, those strings change and three tests fail, although the page itself works. Matching the quote style the code already used keeps the formatting change from touching what the tests read. Lesson: before formatting a whole repo, run the tests, because a test that reads source text as a string is sensitive to style changes.
+
+## Linting in CI (PRG-03)
+
+ESLint with `typescript-eslint` and the React hooks plugin now runs as `npm run lint`, and the CI job in `deploy.yml` runs it after `format:check`. The repo uses TypeScript 5.9, which `typescript-eslint` supports, so no side-by-side setup was needed (unlike movie-recommender and rec-sys, which use TypeScript 7).
+
+ESLint found one real problem: in `src/leak-guard.test.ts` the variable `text` was initialised to an empty string that was never read, because the `try` always assigns it or the `catch` skips the file. The initial value was removed. No rule was switched off.

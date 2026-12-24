@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-06T17:37",
-  "asOfLabel": "6 December 2026, Europe/Berlin",
+  "asOf": "2026-12-24T16:43",
+  "asOfLabel": "24 December 2026, Europe/Berlin",
   "timezone": "Europe/Berlin",
   "stats": {
-    "completedCards": 130,
-    "openOnBoard": 13,
-    "unflagged": 8,
-    "needsDecision": 5,
+    "completedCards": 353,
+    "openOnBoard": 10,
+    "unflagged": 7,
+    "needsDecision": 3,
     "crt": 0,
-    "publicCommits": 170
+    "publicCommits": 426
   },
   "weeks": [
     {
@@ -28,7 +28,7 @@
       "monday": "2026-11-23",
       "sunday": "2026-11-29",
       "cards": 70,
-      "commits": 76,
+      "commits": 78,
       "inProgress": false
     },
     {
@@ -38,7 +38,37 @@
       "monday": "2026-11-30",
       "sunday": "2026-12-06",
       "cards": 27,
-      "commits": 31,
+      "commits": 32,
+      "inProgress": false
+    },
+    {
+      "id": "2026-W50",
+      "label": "Week 50",
+      "range": "7 Dec to 13 Dec 2026",
+      "monday": "2026-12-07",
+      "sunday": "2026-12-13",
+      "cards": 31,
+      "commits": 57,
+      "inProgress": false
+    },
+    {
+      "id": "2026-W51",
+      "label": "Week 51",
+      "range": "14 Dec to 20 Dec 2026",
+      "monday": "2026-12-14",
+      "sunday": "2026-12-20",
+      "cards": 52,
+      "commits": 53,
+      "inProgress": false
+    },
+    {
+      "id": "2026-W52",
+      "label": "Week 52",
+      "range": "21 Dec to 27 Dec 2026",
+      "monday": "2026-12-21",
+      "sunday": "2026-12-27",
+      "cards": 140,
+      "commits": 143,
       "inProgress": true
     }
   ],
@@ -101,7 +131,7 @@
       "date": "2026-11-28",
       "label": "28.11",
       "cards": 10,
-      "commits": 16
+      "commits": 18
     },
     {
       "date": "2026-11-29",
@@ -143,7 +173,115 @@
       "date": "2026-12-06",
       "label": "06.12",
       "cards": 3,
+      "commits": 4
+    },
+    {
+      "date": "2026-12-07",
+      "label": "07.12",
+      "cards": 5,
+      "commits": 5
+    },
+    {
+      "date": "2026-12-08",
+      "label": "08.12",
+      "cards": 7,
+      "commits": 23
+    },
+    {
+      "date": "2026-12-09",
+      "label": "09.12",
+      "cards": 3,
+      "commits": 10
+    },
+    {
+      "date": "2026-12-10",
+      "label": "10.12",
+      "cards": 5,
+      "commits": 6
+    },
+    {
+      "date": "2026-12-11",
+      "label": "11.12",
+      "cards": 1,
+      "commits": 2
+    },
+    {
+      "date": "2026-12-12",
+      "label": "12.12",
+      "cards": 4,
+      "commits": 5
+    },
+    {
+      "date": "2026-12-13",
+      "label": "13.12",
+      "cards": 6,
+      "commits": 6
+    },
+    {
+      "date": "2026-12-14",
+      "label": "14.12",
+      "cards": 6,
+      "commits": 6
+    },
+    {
+      "date": "2026-12-15",
+      "label": "15.12",
+      "cards": 28,
+      "commits": 26
+    },
+    {
+      "date": "2026-12-16",
+      "label": "16.12",
+      "cards": 4,
+      "commits": 4
+    },
+    {
+      "date": "2026-12-17",
+      "label": "17.12",
+      "cards": 4,
+      "commits": 4
+    },
+    {
+      "date": "2026-12-18",
+      "label": "18.12",
+      "cards": 4,
+      "commits": 7
+    },
+    {
+      "date": "2026-12-19",
+      "label": "19.12",
+      "cards": 3,
       "commits": 3
+    },
+    {
+      "date": "2026-12-20",
+      "label": "20.12",
+      "cards": 3,
+      "commits": 3
+    },
+    {
+      "date": "2026-12-21",
+      "label": "21.12",
+      "cards": 3,
+      "commits": 3
+    },
+    {
+      "date": "2026-12-22",
+      "label": "22.12",
+      "cards": 91,
+      "commits": 100
+    },
+    {
+      "date": "2026-12-23",
+      "label": "23.12",
+      "cards": 9,
+      "commits": 3
+    },
+    {
+      "date": "2026-12-24",
+      "label": "24.12",
+      "cards": 37,
+      "commits": 37
     }
   ],
   "cards": [
@@ -1446,68 +1584,2286 @@
       "url": "https://github.com/ali1129js/track-trainer/commit/9ebe072",
       "linkLabel": "9ebe072",
       "fileOnly": false
+    },
+    {
+      "id": "CN-04",
+      "repo": "council-of-eight",
+      "summary": "Card UI",
+      "date": "2026-12-07",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/d66975cd6cf5e8f42304793de9d0547da380e7d0",
+      "linkLabel": "d66975c",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-07",
+      "repo": "council-of-eight",
+      "summary": "e2e: axe and overflow in both themes",
+      "date": "2026-12-07",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/818d55699345e42b643dc57985bf3a8ab38a83a5",
+      "linkLabel": "818d556",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-03",
+      "repo": "track-trainer",
+      "summary": "More animals (hare, squirrel, otter, red deer, birds)",
+      "date": "2026-12-07",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/track-trainer/commit/ae866ccc50e1455886c9281ffee5e8c8aeca737d",
+      "linkLabel": "ae866cc",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-04",
+      "repo": "track-trainer",
+      "summary": "Print-size ruler and measure helper",
+      "date": "2026-12-07",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/track-trainer/commit/346c8da25647c82c978bbcc10a06ce4d28a84218",
+      "linkLabel": "346c8da",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-05",
+      "repo": "track-trainer",
+      "summary": "Trail-pattern diagrams",
+      "date": "2026-12-07",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/track-trainer/commit/afaeb885af08716dc02b0a242caf9c113f3d2fdf",
+      "linkLabel": "afaeb88",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-01",
+      "repo": "tenant-application",
+      "summary": "Create repo and scaffold",
+      "date": "2026-12-08",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/f853f75b10f1bf914cf8cfedf3af616b18f39817",
+      "linkLabel": "f853f75",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-02",
+      "repo": "tenant-application",
+      "summary": "Form model: per-step Zod schemas and progress",
+      "date": "2026-12-08",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/f16ca1042e985ed517297592e69f79f7d3ab0a5e",
+      "linkLabel": "f16ca10",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-05",
+      "repo": "council-of-eight",
+      "summary": "Gemini serverless function",
+      "date": "2026-12-08",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/council-of-eight/pull/1",
+      "linkLabel": "PR #1",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-08",
+      "repo": "council-of-eight",
+      "summary": "Vercel free deploy, README and LEARN.md",
+      "date": "2026-12-08",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/bb849f9",
+      "linkLabel": "bb849f9",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-12",
+      "repo": "council-of-eight",
+      "summary": "Guardrail check on answers",
+      "date": "2026-12-08",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/council-of-eight/pull/1",
+      "linkLabel": "PR #1",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-13",
+      "repo": "council-of-eight",
+      "summary": "Round table redesign (examples, portraits, folding question box)",
+      "date": "2026-12-08",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/council-of-eight/pull/1",
+      "linkLabel": "PR #1",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-07",
+      "repo": "track-trainer",
+      "summary": "Accessibility pass",
+      "date": "2026-12-08",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/track-trainer/commit/d357b70",
+      "linkLabel": "d357b70",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-03",
+      "repo": "tenant-application",
+      "summary": "Step shell, URL step and skip-ahead guard",
+      "date": "2026-12-09",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/4e1e39a037c6d20f6f0fbf849ad3113f0e085ae9",
+      "linkLabel": "4e1e39a",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-04",
+      "repo": "tenant-application",
+      "summary": "Step 1: personal details with accessible errors",
+      "date": "2026-12-09",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/cdaf18f3880091fe5d02a39e2a3f7839089cefb1",
+      "linkLabel": "cdaf18f",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-05",
+      "repo": "tenant-application",
+      "summary": "Step 2: income bracket",
+      "date": "2026-12-09",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/aa476685746c87ce5eba6e82b7b3047a5fbee9fd",
+      "linkLabel": "aa47668",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-06",
+      "repo": "tenant-application",
+      "summary": "Step 3: review with edit for each step",
+      "date": "2026-12-10",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/6571f61d1ce7045e02b28a1626730a5e52cfe0f1",
+      "linkLabel": "6571f61",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-07",
+      "repo": "tenant-application",
+      "summary": "Progress ring",
+      "date": "2026-12-10",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/3f43d3d0e4cecf871aebbb7d94ddce1acef9f14a",
+      "linkLabel": "3f43d3d",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-12",
+      "repo": "code-review-trainer",
+      "summary": "Run the axe and keyboard e2e in CI",
+      "date": "2026-12-10",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/2ef758b1ca6421da876b40700f664790d3707a8c",
+      "linkLabel": "2ef758b",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-10",
+      "repo": "shift-planner-demo",
+      "summary": "Add a CI workflow (lint, typecheck, format, tests, build)",
+      "date": "2026-12-10",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/1840da0a778e05112a5430fa22bda857bda61ef4",
+      "linkLabel": "1840da0",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-10",
+      "repo": "track-trainer",
+      "summary": "Run the axe and keyboard e2e in CI",
+      "date": "2026-12-10",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/track-trainer/commit/5261d47352e7145f07259891c03df8bd4cb1c017",
+      "linkLabel": "5261d47",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-09",
+      "repo": "tictactoe-game",
+      "summary": "Run the axe and overflow e2e in CI",
+      "date": "2026-12-11",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/e39100520b88b3f029f76b2731a5a74ac280de3b",
+      "linkLabel": "e391005",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-08",
+      "repo": "tenant-application",
+      "summary": "Draft autosave with versioned migration",
+      "date": "2026-12-12",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/60dc2490d4fa3fc8ac9cddbe931e8036cc62febe",
+      "linkLabel": "60dc249",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-09",
+      "repo": "movie-recommender",
+      "summary": "Run the browser axe and overflow check in CI",
+      "date": "2026-12-12",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/87a5ad0100b465f7e6f8b51ed56a533dc656f4f4",
+      "linkLabel": "87a5ad0",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-07",
+      "repo": "quiz-app",
+      "summary": "Name the real source in the Further reading link",
+      "date": "2026-12-12",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/quiz-app/commit/2a7f11330bbdf63bfdd1b4d5e873479bc3aaa34a",
+      "linkLabel": "2a7f113",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-09",
+      "repo": "subscription-checkout",
+      "summary": "Move focus to the step heading when the checkout step changes",
+      "date": "2026-12-12",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/a97166fd3a6709c5bbe0aeec9e0f9f8a5229e072",
+      "linkLabel": "a97166f",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-09",
+      "repo": "tenant-application",
+      "summary": "German and English for every screen, with parity tests",
+      "date": "2026-12-13",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/3ce6112e1352194eeb01052bf8f11ca358651657",
+      "linkLabel": "3ce6112",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-10",
+      "repo": "tenant-application",
+      "summary": "Accessibility pass with axe and keyboard-only flow",
+      "date": "2026-12-13",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/tenant-application/commit/bfdda81e21fe28ffe89635a911624e86e8d46876",
+      "linkLabel": "bfdda81",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-13",
+      "repo": "applicant-pipeline",
+      "summary": "Format the drifted files and run format:check in CI",
+      "date": "2026-12-13",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/c2f3c35093b2ef0f37f5c6f635382ccf781117b0",
+      "linkLabel": "c2f3c35",
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-07",
+      "repo": "lyricsfinder-app",
+      "summary": "Timeout and Retry for lrclib requests",
+      "date": "2026-12-13",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/b7af3c9094426a4a2484b182a60c18cae7966470",
+      "linkLabel": "b7af3c9",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-11",
+      "repo": "oee-dashboard-demo",
+      "summary": "Text alternative for the OEE line chart",
+      "date": "2026-12-13",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/bddeebbe70314fdb1cc6cb5e3e975767d5db3980",
+      "linkLabel": "bddeebb",
+      "fileOnly": false
+    },
+    {
+      "id": "PRG-01",
+      "repo": "progress",
+      "summary": "Fix the week switch tabs pattern",
+      "date": "2026-12-13",
+      "week": "2026-W50",
+      "url": "https://github.com/ali1129js/progress/commit/e08941a1cb8981ffe3098f5c1d66d253561e4f94",
+      "linkLabel": "e08941a",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-10",
+      "repo": "tictactoe-game",
+      "summary": "Run format:check in CI",
+      "date": "2026-12-14",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/d568ccc80339259411ae02d6b13a714b8d26b65d",
+      "linkLabel": "d568ccc",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-13",
+      "repo": "code-review-trainer",
+      "summary": "Move focus to the new step heading between session steps",
+      "date": "2026-12-14",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/ca8ddebdaecf755ceaa70cfbc5ddfacf28b032fc",
+      "linkLabel": "ca8ddeb",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-08",
+      "repo": "issuetracker-app",
+      "summary": "Fix the Prettier drift in README.md and run format:check in CI",
+      "date": "2026-12-14",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/1ed64d23b09fc0132ff6a869cf4ad9eabfe0ea6e",
+      "linkLabel": "1ed64d2",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-08",
+      "repo": "quiz-app",
+      "summary": "Stop tracking tsconfig.tsbuildinfo",
+      "date": "2026-12-14",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/quiz-app/commit/ff959010c36fd02c2a945a518492919386b81453",
+      "linkLabel": "ff95901",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-10",
+      "repo": "subscription-checkout",
+      "summary": "Fix the Prettier drift in 10 files and run format:check in CI",
+      "date": "2026-12-14",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/6ac83473506d33451e8bb583f8419850c45c9b8a",
+      "linkLabel": "6ac8347",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-11",
+      "repo": "track-trainer",
+      "summary": "Run format:check in CI",
+      "date": "2026-12-14",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/track-trainer/commit/dd52804c6584ff97ece9a250b5f0b12c4acec5ea",
+      "linkLabel": "dd52804",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-11",
+      "repo": "tenant-application",
+      "summary": "GitHub Pages deploy",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tenant-application/commit/fd381359ad73c5336de05daddda938a0faa4086e",
+      "linkLabel": "fd38135",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-12",
+      "repo": "tenant-application",
+      "summary": "README, LEARN.md and screenshots",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tenant-application/commit/80aedd56affa6f06f83c129ab837011c9831e2f4",
+      "linkLabel": "80aedd5",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-13",
+      "repo": "tenant-application",
+      "summary": "Start a new application after the demo send",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tenant-application/commit/4b2f7b035ddcdd69ebc1a219e6872cba4ce73013",
+      "linkLabel": "4b2f7b0",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-15",
+      "repo": "tenant-application",
+      "summary": "Overflow check at 390 px in CI (e2e job)",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tenant-application/commit/07a9fb60a34db00869656fdc7a35d9f78caa0275",
+      "linkLabel": "07a9fb6",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-16",
+      "repo": "tenant-application",
+      "summary": "Hide Delete draft after the demo send",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tenant-application/commit/2e072f0b928e91ce45ebe1e3a874b4643c02fde2",
+      "linkLabel": "2e072f0",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-14",
+      "repo": "applicant-pipeline",
+      "summary": "axe-core test on the board, drawer and dialogs",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/cda42fc4e554fb872fe8c1e1090054a9c65fb0e0",
+      "linkLabel": "cda42fc",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-15",
+      "repo": "applicant-pipeline",
+      "summary": "Overflow check at 1280 and 390 px in CI (e2e job)",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/1ff58a82968065672e2d2ba38a283d837981b86c",
+      "linkLabel": "1ff58a8",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-11",
+      "repo": "tictactoe-game",
+      "summary": "No tab overflow at 360 px, and add 360 px to the e2e widths",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/ebdc54657ce9e940a0e80751f5b15d14499f8c86",
+      "linkLabel": "ebdc546",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-07",
+      "repo": "buildrig-app",
+      "summary": "Add Prettier and run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/15bfa4b4112c86a54dab8c3a1025d000c14e5e03",
+      "linkLabel": "15bfa4b",
+      "fileOnly": false
+    },
+    {
+      "id": "BR-08",
+      "repo": "buildrig-app",
+      "summary": "Add ESLint and run lint in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/buildrig-app/commit/8e348de769f526629791d28450e5218cbea31d2a",
+      "linkLabel": "8e348de",
+      "fileOnly": false
+    },
+    {
+      "id": "BRD-01",
+      "repo": "",
+      "summary": "Board tidy-up after the 15.12 audit",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": null,
+      "linkLabel": null,
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-08",
+      "repo": "lyricsfinder-app",
+      "summary": "Run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/8acd41cde69ccb90bec8d17dd799a2416dcfdaa6",
+      "linkLabel": "8acd41c",
+      "fileOnly": false
+    },
+    {
+      "id": "LYR-09",
+      "repo": "lyricsfinder-app",
+      "summary": "axe-core test on search, results and the lyrics page",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/lyricsfinder-app/commit/f3776c5d6b916b96275c924041d4beeeb55d17c8",
+      "linkLabel": "f3776c5",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-10",
+      "repo": "movie-recommender",
+      "summary": "Add Prettier and run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/d86446bc5e300dc9e4924a0ca5b8abd1d58cee26",
+      "linkLabel": "d86446b",
+      "fileOnly": false
+    },
+    {
+      "id": "MOV-11",
+      "repo": "movie-recommender",
+      "summary": "Add ESLint and run lint in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/movie-recommender/commit/2ba8a5c9d3f37f7baf510fdc0f794a5252e31d00",
+      "linkLabel": "2ba8a5c",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-12",
+      "repo": "oee-dashboard-demo",
+      "summary": "Run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/058f18763903a0b8b746dde473d88bc79d33c4f7",
+      "linkLabel": "058f187",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-13",
+      "repo": "oee-dashboard-demo",
+      "summary": "axe-core test on the dashboard pages",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/1775d9e4015c6a91dd40ffea438e0a530e804c9d",
+      "linkLabel": "1775d9e",
+      "fileOnly": false
+    },
+    {
+      "id": "PF-07",
+      "repo": "portfolio",
+      "summary": "Add the OEE dashboard as a card",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": null,
+      "linkLabel": "582464f",
+      "fileOnly": false
+    },
+    {
+      "id": "PLN-11",
+      "repo": "shift-planner-demo",
+      "summary": "axe-core test on the main planner views",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/shift-planner-demo/commit/bbdfccd9aa20dccb322479bd2b41a90d4454ca5b",
+      "linkLabel": "bbdfccd",
+      "fileOnly": false
+    },
+    {
+      "id": "PRG-02",
+      "repo": "progress",
+      "summary": "Add Prettier and run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/progress/commit/9af6b3f85cc15181eae0b711bb007b407291f45b",
+      "linkLabel": "9af6b3f",
+      "fileOnly": false
+    },
+    {
+      "id": "PRG-03",
+      "repo": "progress",
+      "summary": "Add ESLint and run lint in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/progress/commit/e8c089bb71c1d30ca147cc5fd7d6eef38ce85ca6",
+      "linkLabel": "e8c089b",
+      "fileOnly": false
+    },
+    {
+      "id": "REC-03",
+      "repo": "rec-sys",
+      "summary": "Add Prettier and run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/rec-sys/commit/faa98770415c77aecb251672f1add629e0e34a53",
+      "linkLabel": "faa9877",
+      "fileOnly": false
+    },
+    {
+      "id": "REC-04",
+      "repo": "rec-sys",
+      "summary": "Add ESLint and run lint in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/rec-sys/commit/b52ef78006de3cdfb7ea27e767da7e4545a32111",
+      "linkLabel": "b52ef78",
+      "fileOnly": false
+    },
+    {
+      "id": "TYP-07",
+      "repo": "speedtyping-app",
+      "summary": "Run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/31fa355d51e66b85f29bf0ad47f8e8aded3ef4c1",
+      "linkLabel": "31fa355",
+      "fileOnly": false
+    },
+    {
+      "id": "TYP-08",
+      "repo": "speedtyping-app",
+      "summary": "axe-core test on the typing test and custom text form",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/speedtyping-app/commit/ccb6a122ed755498c7ebe13deb22070b44006eb2",
+      "linkLabel": "ccb6a12",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-07",
+      "repo": "WeatherReact",
+      "summary": "Set the GitHub default branch to `master`",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": null,
+      "linkLabel": null,
+      "fileOnly": false
+    },
+    {
+      "id": "WX-08",
+      "repo": "WeatherReact",
+      "summary": "Run format:check in CI",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/a97fed76a377f32c165bdb25617e485f3b9431c7",
+      "linkLabel": "a97fed7",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-09",
+      "repo": "WeatherReact",
+      "summary": "axe-core test in Vitest on search, results and the forecast",
+      "date": "2026-12-15",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/5fba140e11da1df9c389a283878ef15d86865864",
+      "linkLabel": "5fba140",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-14",
+      "repo": "code-review-trainer",
+      "summary": "Run format:check in CI",
+      "date": "2026-12-16",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/019c905ce0e3623894e012b4a91e30b37d2dd803",
+      "linkLabel": "019c905",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-03",
+      "repo": "issuetracker-app",
+      "summary": "Sort control (status, newest, priority)",
+      "date": "2026-12-16",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/97b18858ac083475740f0611ec1d9ea1a1397cf3",
+      "linkLabel": "97b1885",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-07",
+      "repo": "schichtlohn-check",
+      "summary": "Fetch holidays from OpenHolidays, keep the built-in list as offline fallback",
+      "date": "2026-12-16",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/2676b3585eeb49fb2caa3b7582cf6b1ad897eab3",
+      "linkLabel": "2676b35",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-12",
+      "repo": "track-trainer",
+      "summary": "Add 360 px to the e2e widths",
+      "date": "2026-12-16",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/track-trainer/commit/3aae5a614af52b7a5bb3bc61e7a6da033a50ee16",
+      "linkLabel": "3aae5a6",
+      "fileOnly": false
+    },
+    {
+      "id": "ARC-12",
+      "repo": "tictactoe-game",
+      "summary": "npm audit fix for the critical dev-dependency alert",
+      "date": "2026-12-17",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tictactoe-game/commit/07674cfebde93d2ac9976683e7838c63d86ddfbe",
+      "linkLabel": "07674cf",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-10",
+      "repo": "oee-dashboard-demo",
+      "summary": "Energy cost per shift and Berlin/Brandenburg holidays as planned downtime",
+      "date": "2026-12-17",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/cecb99a",
+      "linkLabel": "cecb99a",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-09",
+      "repo": "quiz-app",
+      "summary": "Add Prettier and run format:check in CI",
+      "date": "2026-12-17",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/quiz-app/commit/e75236e2b6f677f1c0105c53847177238b5b0d82",
+      "linkLabel": "e75236e",
+      "fileOnly": false
+    },
+    {
+      "id": "SUB-11",
+      "repo": "subscription-checkout",
+      "summary": "axe-core test on the four checkout steps",
+      "date": "2026-12-17",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/subscription-checkout/commit/d6fe6b1cc2f55883dbd05f6394471a2e3643a3d0",
+      "linkLabel": "d6fe6b1",
+      "fileOnly": false
+    },
+    {
+      "id": "APF-14",
+      "repo": "tenant-application",
+      "summary": "Address autocomplete with Photon (combobox, manual entry still works)",
+      "date": "2026-12-18",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/tenant-application/commit/3079495f889afca3bab41075930d0f899027f16c",
+      "linkLabel": "3079495",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-09",
+      "repo": "issuetracker-app",
+      "summary": "axe-core test on the issue list, form and confirm dialog",
+      "date": "2026-12-18",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/920f90c30a7c14708311a85f53cd7791a1c61367",
+      "linkLabel": "920f90c",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-08",
+      "repo": "schichtlohn-check",
+      "summary": "Settings UI test for the holiday fetch (toggle, source, differences, fallback note)",
+      "date": "2026-12-18",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/1ffc7ffd5e3c96aa46135ab159c91d58af7eccd3",
+      "linkLabel": "1ffc7ff",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-01",
+      "repo": "WeatherReact",
+      "summary": "README live link and LEARN.md",
+      "date": "2026-12-18",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/40e0290205c92ff943cbc9b15176320f36659fd3",
+      "linkLabel": "40e0290",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-04",
+      "repo": "issuetracker-app",
+      "summary": "`updatedAt` on create and edit",
+      "date": "2026-12-19",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/83c2a3836083599d7814d4c6596819be72d447c6",
+      "linkLabel": "83c2a38",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-14",
+      "repo": "oee-dashboard-demo",
+      "summary": "Check the new OEE-10 cards at 390 px and in all three themes, add screenshots",
+      "date": "2026-12-19",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/c5f0b7d9127211461ccbcbea9845c186d8b38a70",
+      "linkLabel": "c5f0b7d",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-10",
+      "repo": "quiz-app",
+      "summary": "axe-core test on the start screen, a question and the result",
+      "date": "2026-12-19",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/quiz-app/commit/b53dd9ad15506abaf04415877813132ad50fedba",
+      "linkLabel": "b53dd9a",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-09",
+      "repo": "schichtlohn-check",
+      "summary": "Show last-fetched date and a Fetch again button for holidays",
+      "date": "2026-12-20",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/8749529ee4872909683e0d79d5cd50eae141d244",
+      "linkLabel": "8749529",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-02",
+      "repo": "WeatherReact",
+      "summary": "Gloss themes, remove High contrast, add motion toggle (Ali 25.11.2026: never high-contrast)",
+      "date": "2026-12-20",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/21b6e26512886204835e3d8a423f824448e744fa",
+      "linkLabel": "21b6e26",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-04",
+      "repo": "WeatherReact",
+      "summary": "Hourly strip for the selected day",
+      "date": "2026-12-20",
+      "week": "2026-W51",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/ccb3c5450078398a5b1959b2472dcf8ab3ded0ca",
+      "linkLabel": "ccb3c54",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-02",
+      "repo": "issuetracker-app",
+      "summary": "JSON backup: export and import",
+      "date": "2026-12-21",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/e90929997259cd2abbbdd19871bceaf34adadbf6",
+      "linkLabel": "e909299",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-10",
+      "repo": "issuetracker-app",
+      "summary": "npm audit fix for the critical dev-dependency alert",
+      "date": "2026-12-21",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/7613ce2",
+      "linkLabel": "7613ce2",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-15",
+      "repo": "oee-dashboard-demo",
+      "summary": "Show the data date for prices and holidays and a Neu laden button",
+      "date": "2026-12-21",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/1123c4c0f50f59678251f41185127232e446c64a",
+      "linkLabel": "1123c4c",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-16",
+      "repo": "applicant-pipeline",
+      "summary": "Fix 4 Dependabot alerts",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/0becbdf9eda3b163ef13fbbffe88c683efef3e36",
+      "linkLabel": "0becbdf",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-17",
+      "repo": "applicant-pipeline",
+      "summary": "Board JSON backup export and import",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/da50b2dba6478ce6cd6745a5d13638957968ad9c",
+      "linkLabel": "da50b2d",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-18",
+      "repo": "applicant-pipeline",
+      "summary": "CSV export of filtered applicants",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/64c6574eaf12443b32be84da5dedc2cca2f61052",
+      "linkLabel": "64c6574",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-19",
+      "repo": "applicant-pipeline",
+      "summary": "Add root LEARN.md architecture and rules guide",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/bc6e325d1b327c5bad78d094cc8d2801285a5f21",
+      "linkLabel": "bc6e325",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-20",
+      "repo": "applicant-pipeline",
+      "summary": "Print view of pipeline board",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/b9b7b497a485ce38963ab855d0990d17bed20462",
+      "linkLabel": "b9b7b49",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-21",
+      "repo": "applicant-pipeline",
+      "summary": "Versioned JSON backup export and import",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/e6c31795b9c3b8a78edd0f5ed317ab831d62de0a",
+      "linkLabel": "e6c3179",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-22",
+      "repo": "applicant-pipeline",
+      "summary": "Copy board summary as Markdown",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/80010a1",
+      "linkLabel": "80010a1",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-23",
+      "repo": "applicant-pipeline",
+      "summary": "Copy one applicant as plain text",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/8c4b7a8bf9db6c7b971b503a6bd66f3b32d4a9dc",
+      "linkLabel": "8c4b7a8",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-09",
+      "repo": "contact-keeper",
+      "summary": "Fix 3 Dependabot alerts (client/server)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/583e852130dc077b079e07ec2674b39a9910f83c",
+      "linkLabel": "583e852",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-10",
+      "repo": "contact-keeper",
+      "summary": "Import contacts from JSON",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/15928d45cec25e1f7deaba3be8a7617cf198af04",
+      "linkLabel": "15928d4",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-11",
+      "repo": "contact-keeper",
+      "summary": "Client-side CSV export of contacts",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/cdfcd975aabe22e1c079c011fc2b4df24937f066",
+      "linkLabel": "cdfcd97",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-12",
+      "repo": "contact-keeper",
+      "summary": "Add root LEARN.md architecture and rules guide",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/df9dea2ec366f23762c3175710b2b4a9586ac82e",
+      "linkLabel": "df9dea2",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-13",
+      "repo": "contact-keeper",
+      "summary": "vitest-axe accessibility tests on client",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/c31afc22f0cbdcb877bae20c6f1f5b8778dc2a49",
+      "linkLabel": "c31afc2",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-14",
+      "repo": "contact-keeper",
+      "summary": "Client-only print view of contacts",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/7d806c431e3e45723f2331a6d0084d165a85c2ac",
+      "linkLabel": "7d806c4",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-15",
+      "repo": "contact-keeper",
+      "summary": "Copy contact as plain text",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/6e0b8d0707c79af451798411da11646e0442f422",
+      "linkLabel": "6e0b8d0",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-16",
+      "repo": "contact-keeper",
+      "summary": "Copy visible contacts as a Markdown table",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/b14dda76eeabff440f5e412bb366c54b984881cf",
+      "linkLabel": "b14dda7",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-14",
+      "repo": "council-of-eight",
+      "summary": "Test the API handler error paths",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/2c785eea100d48c99a387e6954e904285c832bc1",
+      "linkLabel": "2c785ee",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-15",
+      "repo": "council-of-eight",
+      "summary": "Ctrl/Cmd+Enter submit shortcut in AskForm",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/454b345ba79c26b0a5bbd8492820d68abce64578",
+      "linkLabel": "454b345",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-16",
+      "repo": "council-of-eight",
+      "summary": "Add Copy answer button on each council response",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/19e4cb8a19ec9b414110e2402bf6ed4d6113159c",
+      "linkLabel": "19e4cb8",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-17",
+      "repo": "council-of-eight",
+      "summary": "Markdown (.md) export of council session",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/de5b8c78787c92f2e050493a43cf25bdad655781",
+      "linkLabel": "de5b8c7",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-18",
+      "repo": "council-of-eight",
+      "summary": "Fast unit-level vitest-axe accessibility suite",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/6ab95640fa40ba3cb1d7c9c330ab972fa8b171c1",
+      "linkLabel": "6ab9564",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-19",
+      "repo": "council-of-eight",
+      "summary": "Print view of a decision",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/fff3882f05f3e31a2cf755e8a32226d3bc97aaed",
+      "linkLabel": "fff3882",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-20",
+      "repo": "council-of-eight",
+      "summary": "Autosave and recover draft question in AskForm",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/81196d4c80f163463bd2b4b6f1107c1c457fbde1",
+      "linkLabel": "81196d4",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-21",
+      "repo": "council-of-eight",
+      "summary": "? keyboard shortcuts help dialog",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/a31b4d78727331c142355a5e77cabad763fdbdc0",
+      "linkLabel": "a31b4d7",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-22",
+      "repo": "council-of-eight",
+      "summary": "CSV export of session member answers",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/8fabc3feaf545e50545cd7c5e1743ee0b267f69d",
+      "linkLabel": "8fabc3f",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-15",
+      "repo": "code-review-trainer",
+      "summary": "Weak-spot record JSON backup export and import",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/0c6e7b21a9e35fc1a596877d3e2df874a7bcbf21",
+      "linkLabel": "0c6e7b2",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-16",
+      "repo": "code-review-trainer",
+      "summary": "Weak-spots CSV export",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/23a8e7fc4250a536fe2b72593a90bbe6085903ed",
+      "linkLabel": "23a8e7f",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-17",
+      "repo": "code-review-trainer",
+      "summary": "Fast unit-level vitest-axe accessibility suite",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/1a19ea0048684f8313a878a672df2dac1adbf048",
+      "linkLabel": "1a19ea0",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-18",
+      "repo": "code-review-trainer",
+      "summary": "Print the session report",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/117511917156d6e30b67961c49aee8ac88f1364f",
+      "linkLabel": "1175119",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-19",
+      "repo": "code-review-trainer",
+      "summary": "Copy session report as Markdown",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/48adbc72b43b834031a9640bc0ae40c81e4d5f51",
+      "linkLabel": "48adbc7",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-20",
+      "repo": "code-review-trainer",
+      "summary": "n next step and ? help shortcuts",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/78274d50c24e3858f656190199c65d455db3790c",
+      "linkLabel": "78274d5",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-21",
+      "repo": "code-review-trainer",
+      "summary": "Sync level and mode with ?level= and ?mode= in the URL",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/e4d15ea04c1df77210acfb4b8f5bb514129e951e",
+      "linkLabel": "e4d15ea",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-05",
+      "repo": "issuetracker-app",
+      "summary": "Keyboard shortcut to start a new issue",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/642ece5666714e1ff824a26811954c79dcb5d640",
+      "linkLabel": "642ece5",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-06",
+      "repo": "issuetracker-app",
+      "summary": "Schema and storage for optional Assigned and Due",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/3459d576af7c40e45961b79c9227b14629f7f09a",
+      "linkLabel": "3459d57",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-07",
+      "repo": "issuetracker-app",
+      "summary": "Form, list and overdue filter",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/bfc900600c3760f560a9f6fc11407fc447491b44",
+      "linkLabel": "bfc9006",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-11",
+      "repo": "issuetracker-app",
+      "summary": "Keyboard shortcut / to focus search and Escape to clear",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/2805275c9c15c227dcc9a9fd607e0960de1b348a",
+      "linkLabel": "2805275",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-12",
+      "repo": "issuetracker-app",
+      "summary": "Add root LEARN.md architecture and rules guide",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/12a0f8ba799ef7935e02cc50cca07912696981e7",
+      "linkLabel": "12a0f8b",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-13",
+      "repo": "issuetracker-app",
+      "summary": "CSV export of filtered issues",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/a3fe1c25cef6e4c0715a1b434464942893813f0d",
+      "linkLabel": "a3fe1c2",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-14",
+      "repo": "issuetracker-app",
+      "summary": "URL state for filters",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/7c5cc36814ca6eb7f5d43f3801adea18a9201d4c",
+      "linkLabel": "7c5cc36",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-15",
+      "repo": "issuetracker-app",
+      "summary": "n new-issue shortcut + ? keyboard shortcuts help dialog",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/21efe1689cc408100890f1434dd015ee6714aefc",
+      "linkLabel": "21efe16",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-16",
+      "repo": "issuetracker-app",
+      "summary": "Copy filtered issues as Markdown",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/9ed7bd85ff48cdada99c480637519bf9cfbb7338",
+      "linkLabel": "9ed7bd8",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-17",
+      "repo": "issuetracker-app",
+      "summary": "Print view and Print button",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/f3233c86632a5e7a2e24b373042f03c5cc65e1dc",
+      "linkLabel": "f3233c8",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-16",
+      "repo": "oee-dashboard-demo",
+      "summary": "Clear cross-spawn and minimatch alerts",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/df803c77ab5733154ee3788cb5876efd81d08efe",
+      "linkLabel": "df803c7",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-17",
+      "repo": "oee-dashboard-demo",
+      "summary": "CSV export on the Historie page",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/dc4fc232669fe4775ba77ce8001ab6264d967c84",
+      "linkLabel": "dc4fc23",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-18",
+      "repo": "oee-dashboard-demo",
+      "summary": "Keyboard shortcuts (Space play/pause, 1-4 switch views)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/d87bd7412a2d8f04150bfe531fec2a7cb40182a8",
+      "linkLabel": "d87bd74",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-19",
+      "repo": "oee-dashboard-demo",
+      "summary": "Add root LEARN.md architecture and rules guide",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/569cd5eef5032ef3f4f5c42fc96abbcb21cca1b2",
+      "linkLabel": "569cd5e",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-20",
+      "repo": "oee-dashboard-demo",
+      "summary": "Copy KPI summary button on Uebersicht",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/e06f62de5711aa0ee4138ce2b0a18ab8d5b38b25",
+      "linkLabel": "e06f62d",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-21",
+      "repo": "oee-dashboard-demo",
+      "summary": "Print stylesheet and Print button",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/da08adad7d48bff417fe97c048bb9530158ed14c",
+      "linkLabel": "da08ada",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-22",
+      "repo": "oee-dashboard-demo",
+      "summary": "Versioned JSON backup of settings",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/cb2530e17862680c5d9168dc7f56f3f025994310",
+      "linkLabel": "cb2530e",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-23",
+      "repo": "oee-dashboard-demo",
+      "summary": "? shortcut help dialog",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/9cc0d84fd7d10b01616b6a793172030502d0f648",
+      "linkLabel": "9cc0d84",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-24",
+      "repo": "oee-dashboard-demo",
+      "summary": "Sync active view with ?view= in the URL",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/f4a7dc360bb452ccde413acdc29907dfd95d6301",
+      "linkLabel": "f4a7dc3",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-25",
+      "repo": "oee-dashboard-demo",
+      "summary": "Download Historie as a Markdown .md file",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/28b38802ea60d2efd0ac16c82600d1affddd0dbf",
+      "linkLabel": "28b3880",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-11",
+      "repo": "quiz-app",
+      "summary": "Security bump: vite/vitest/tinypool (11 alerts)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/b870bb690e61c59be4a287ae5c4e2f3181b161d0",
+      "linkLabel": "b870bb6",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-12",
+      "repo": "quiz-app",
+      "summary": "Keyboard answering: 1-4 pick, Enter next",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/ad6142838117253a8f6adda35ba36d2e57075abe",
+      "linkLabel": "ad61428",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-13",
+      "repo": "quiz-app",
+      "summary": "JSON backup export and import of progress",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/1b13e7d75cae8f796f71eb5f1e78fa581929e89b",
+      "linkLabel": "1b13e7d",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-14",
+      "repo": "quiz-app",
+      "summary": "Add root LEARN.md architecture and rules guide",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/ff4db0b102ec2ef453d38942129c5dc22f026d5b",
+      "linkLabel": "ff4db0b",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-15",
+      "repo": "quiz-app",
+      "summary": "Copy result and Print buttons on Results",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/43743f1e58bfcb7f8914c175f4a66ee3bfc64a97",
+      "linkLabel": "43743f1",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-16",
+      "repo": "quiz-app",
+      "summary": "Direct deck deep link (?deck=)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/de0a655fd4b6349eb0f6d0ea975d6358dd280d94",
+      "linkLabel": "de0a655",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-17",
+      "repo": "quiz-app",
+      "summary": "Markdown export of a result",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/57047827bed0129cac42edb26fed762b4c6a401b",
+      "linkLabel": "5704782",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-18",
+      "repo": "quiz-app",
+      "summary": "Keyboard answer shortcuts (1-4 select, Enter advances)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/acbcdb838c9aad696417fa978bfc9dffea56ab5a",
+      "linkLabel": "acbcdb8",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-19",
+      "repo": "quiz-app",
+      "summary": "? keyboard shortcuts help dialog",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/ae6b94535b5c89a54dbf9935605e593161349a18",
+      "linkLabel": "ae6b945",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-20",
+      "repo": "quiz-app",
+      "summary": "CSV export of quiz results",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/bf9f67b81c9c01e154156488bb19843138f7a5f4",
+      "linkLabel": "bf9f67b",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-10",
+      "repo": "schichtlohn-check",
+      "summary": "Fix critical vite alert (npm audit fix)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/712a5abeced48a854d29e02a8855a53c0f44bb60",
+      "linkLabel": "712a5ab",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-11",
+      "repo": "schichtlohn-check",
+      "summary": "Add root LEARN.md architecture and rules guide",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/3c095fcc641898ec7e5cd5673a311bff71606275",
+      "linkLabel": "3c095fc",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-12",
+      "repo": "schichtlohn-check",
+      "summary": "Add CSV export of computed shift rows",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/64caf0824548f96b1f8a5df27bd63850ec003208",
+      "linkLabel": "64caf08",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-13",
+      "repo": "schichtlohn-check",
+      "summary": "Print-friendly pay summary (@media print + Print button)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/3c41cba04eb829833a1fb6111b2eca9b48822390",
+      "linkLabel": "3c41cba",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-14",
+      "repo": "schichtlohn-check",
+      "summary": "vitest-axe accessibility suite across pages",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/301b088cffc2a3944c9d8609b1e1129674d02904",
+      "linkLabel": "301b088",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-15",
+      "repo": "schichtlohn-check",
+      "summary": "Copy monthly pay summary as Markdown",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/40bf1299893152c0da793795ddf69f60c5a7df6f",
+      "linkLabel": "40bf129",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-16",
+      "repo": "schichtlohn-check",
+      "summary": "URL state for month (?month=YYYY-MM)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/570400e07d4e418e23d7ef8c528424c6961d1027",
+      "linkLabel": "570400e",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-17",
+      "repo": "schichtlohn-check",
+      "summary": "? keyboard shortcuts help dialog + prev/next month keys",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/bc981571413becd3087e2ede0fd05f974ae86429",
+      "linkLabel": "bc98157",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-18",
+      "repo": "schichtlohn-check",
+      "summary": "Copy one shift's pay breakdown as plain text (DE/EN)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/b1156db4b2b1be96d8c1bac962478a67c2addcc0",
+      "linkLabel": "b1156db",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-13",
+      "repo": "track-trainer",
+      "summary": "Check i18n key parity (DE/EN)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/b2967644c58b7e994e583e2b246db4c277fc5633",
+      "linkLabel": "b296764",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-14",
+      "repo": "track-trainer",
+      "summary": "Keyboard shortcuts on quiz screens",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/a3ae38169f11956a3db00df4a9473995552ca438",
+      "linkLabel": "a3ae381",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-15",
+      "repo": "track-trainer",
+      "summary": "JSON progress backup export and import",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/828fe609b1a9e65d3dfb4bfce6cd08e40de6212b",
+      "linkLabel": "828fe60",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-16",
+      "repo": "track-trainer",
+      "summary": "Add per-topic progress CSV export",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/c4ed101adceb9e1ec0a8040727ba8486b2a22a3e",
+      "linkLabel": "c4ed101",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-17",
+      "repo": "track-trainer",
+      "summary": "vitest-axe accessibility tests",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/7937c90",
+      "linkLabel": "7937c90",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-18",
+      "repo": "track-trainer",
+      "summary": "Print view for animal card and lookup list",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/518e235f55f332d9e056480ed0b7bf001f878121",
+      "linkLabel": "518e235",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-19",
+      "repo": "track-trainer",
+      "summary": "Copy animal card as plain text",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/5f39530e46cf106e9e9690d30224652140dbbc2e",
+      "linkLabel": "5f39530",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-20",
+      "repo": "track-trainer",
+      "summary": "?view= and animal deep link",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/1cb4c6156c0ed686f1087754ba2e6678a621cd77",
+      "linkLabel": "1cb4c61",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-21",
+      "repo": "track-trainer",
+      "summary": "? keyboard shortcuts help dialog (EN/DE)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/09a7661478b8b90ce14baa3fc908620f1b96a1c3",
+      "linkLabel": "09a7661",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-05",
+      "repo": "WeatherReact",
+      "summary": "Precipitation and sunrise/sunset on the current card",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/899a199e714b7776eef0b5b8a2aa2f43c78e106b",
+      "linkLabel": "899a199",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-06",
+      "repo": "WeatherReact",
+      "summary": "Remember a home city",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/9dceecfe95b56627d250b68359eeaefd188873e5",
+      "linkLabel": "9dceecf",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-10",
+      "repo": "WeatherReact",
+      "summary": "Clear 6 Dependabot alerts (vite, cross-spawn, minimatch)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/ec66e40ddd27aeb36c6239d4de5f409aaed07d61",
+      "linkLabel": "ec66e40",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-11",
+      "repo": "WeatherReact",
+      "summary": "Global keyboard shortcuts (/ to search, U to toggle units)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/28ce147590f89b3c92ff1f435623cf03b7e29e8d",
+      "linkLabel": "28ce147",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-12",
+      "repo": "WeatherReact",
+      "summary": "Add Copy forecast button with plain-text formatter",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/281edeb49264ead2019e50f257c15275ab6f7ce5",
+      "linkLabel": "281edeb",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-13",
+      "repo": "WeatherReact",
+      "summary": "Daily forecast CSV export",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/fe3d24ae06750d7d6dd705c42a159c88ff30e789",
+      "linkLabel": "fe3d24a",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-14",
+      "repo": "WeatherReact",
+      "summary": "URL state sync (?city=&unit=)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/9a7efebdf86b1fe5d2ec5b735827543970b85d81",
+      "linkLabel": "9a7efeb",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-15",
+      "repo": "WeatherReact",
+      "summary": "Print view of the forecast",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/86d2a2cbb3d9f59c532a590ce1492a2a6f289a5d",
+      "linkLabel": "86d2a2c",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-16",
+      "repo": "WeatherReact",
+      "summary": "Versioned JSON backup of preferences",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/fb1ec5e1e1776de8435d84d6bd334f925e8afbc7",
+      "linkLabel": "fb1ec5e",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-17",
+      "repo": "WeatherReact",
+      "summary": "Download forecast as Markdown (.md)",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/91bfaf02e04bdbe4dde732184dd796ccbe5cee8f",
+      "linkLabel": "91bfaf0",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-18",
+      "repo": "WeatherReact",
+      "summary": "? keyboard shortcuts help dialog",
+      "date": "2026-12-22",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/e75d39c2322dcebbee00eb81eb68e5c1e46bc02b",
+      "linkLabel": "e75d39c",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-24",
+      "repo": "applicant-pipeline",
+      "summary": "? keyboard shortcuts help dialog",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/cbe05ba7dd79d72e21c631217afdfe40149b8be8",
+      "linkLabel": "cbe05ba",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-23",
+      "repo": "council-of-eight",
+      "summary": "Question character counter with soft-limit hint",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/ba7ebf80e7ed923c6cd969796094cdd93e4e91a4",
+      "linkLabel": "ba7ebf8",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-22",
+      "repo": "code-review-trainer",
+      "summary": "Accuracy per category on weak-spot record",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/a1e09acb4734c44f09b30138adf5403db19ed1ed",
+      "linkLabel": "a1e09ac",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-18",
+      "repo": "issuetracker-app",
+      "summary": "Clear filters button and active-filter count badge",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/bd94f9cd55878095584dd425fc88bd66b716247d",
+      "linkLabel": "bd94f9c",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-26",
+      "repo": "oee-dashboard-demo",
+      "summary": "CSV export for downtime reasons",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/c43d12bc786b3535289a1d4c2b2d76e0195dc8f8",
+      "linkLabel": "c43d12b",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-21",
+      "repo": "quiz-app",
+      "summary": "Summary stats bar on Results",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/58988532e939ae8efd6d9d6e23c7a8e37b756d99",
+      "linkLabel": "5898853",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-19",
+      "repo": "schichtlohn-check",
+      "summary": "Download monthly pay summary as .md",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/5d509b3e3e5cb6628eebdeddedc0dc4c02d39cc7",
+      "linkLabel": "5d509b3",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-22",
+      "repo": "track-trainer",
+      "summary": "Copy progress as Markdown (EN/DE)",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/728f4ecd9dfefca569a0c8925dd23a81b813dcc3",
+      "linkLabel": "728f4ec",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-19",
+      "repo": "WeatherReact",
+      "summary": "Copy current conditions as plain text",
+      "date": "2026-12-23",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/0f2f39528acf0c367a77806bc8531864fc9a1bc4",
+      "linkLabel": "0f2f395",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-25",
+      "repo": "applicant-pipeline",
+      "summary": "\"Clear filters\" button with active-filter count badge",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/7297600c451578b8c03096c88cf1f5f169f801a4",
+      "linkLabel": "7297600",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-26",
+      "repo": "applicant-pipeline",
+      "summary": "Download board summary as Markdown",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/466386b3a78d3a700d77774fba0c83703f7bc407",
+      "linkLabel": "466386b",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-27",
+      "repo": "applicant-pipeline",
+      "summary": "Applied date (newest first) sort option",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/5953597780b51fec45aa07fafae7f38bdc99a7ee",
+      "linkLabel": "5953597",
+      "fileOnly": false
+    },
+    {
+      "id": "APP-28",
+      "repo": "applicant-pipeline",
+      "summary": "Edit an existing note in the detail drawer",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/applicant-pipeline/commit/c4f2310b26d7c118181f8f242ae179ffaf728b0d",
+      "linkLabel": "c4f2310",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-17",
+      "repo": "contact-keeper",
+      "summary": "Keyboard shortcuts help dialog (?, / filter, n new)",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/961a7b6ef98185ef91bb733ba10ffa5ad838bf91",
+      "linkLabel": "961a7b6",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-18",
+      "repo": "contact-keeper",
+      "summary": "All / Personal / Professional type filter",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/d8d220efdcda8476b484136f3adf5f28d9aa98a4",
+      "linkLabel": "d8d220e",
+      "fileOnly": false
+    },
+    {
+      "id": "CK-19",
+      "repo": "contact-keeper",
+      "summary": "Download .md for visible contacts",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/contact-keeper/commit/a6bc1ad34c6bdec4c27a8799d76b3c93f8b6a8be",
+      "linkLabel": "a6bc1ad",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-24",
+      "repo": "council-of-eight",
+      "summary": "\"Copy session as Markdown\" button on DecisionCard",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/4f5463bb6ff3fb6209cf6f15525ae19798672a5a",
+      "linkLabel": "4f5463b",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-25",
+      "repo": "council-of-eight",
+      "summary": "Recent questions list of the last 5",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/29ea69a4f36f298627a4b4f7821b35296fa5127f",
+      "linkLabel": "29ea69a",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-26",
+      "repo": "council-of-eight",
+      "summary": "Show the asked question above the council results",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/c35345b80882421f47020fad65ca3d03c684b48e",
+      "linkLabel": "c35345b",
+      "fileOnly": false
+    },
+    {
+      "id": "CN-27",
+      "repo": "council-of-eight",
+      "summary": "Remove one question from Recent questions",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/council-of-eight/commit/880252a1462c77ab2b92faf0c4d1c31a249031f9",
+      "linkLabel": "880252a",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-23",
+      "repo": "code-review-trainer",
+      "summary": "\"Copy weak spots as Markdown\" accuracy table",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/1057b16d184a311a973759f52cc64a05aae7f998",
+      "linkLabel": "1057b16",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-24",
+      "repo": "code-review-trainer",
+      "summary": "Recent reviews list on the Weak spots panel",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/e2ec802759ffaccc00eec49b6f5df48436ea957c",
+      "linkLabel": "e2ec802",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-25",
+      "repo": "code-review-trainer",
+      "summary": "Download session report as Markdown",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/60d7fa0b6ae5c47b44d92ad0ad00319e234bb335",
+      "linkLabel": "60d7fa0",
+      "fileOnly": false
+    },
+    {
+      "id": "CRT-26",
+      "repo": "code-review-trainer",
+      "summary": "Download weak spots as Markdown",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/code-review-trainer/commit/3bac13a166849e0a7010a82cbc8d7f742ba92021",
+      "linkLabel": "3bac13a",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-19",
+      "repo": "issuetracker-app",
+      "summary": "Filtered issue stats strip (open/closed, priority, overdue)",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/925aa606046a809cafca4ce16917ffb86c2ffbc0",
+      "linkLabel": "925aa60",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-20",
+      "repo": "issuetracker-app",
+      "summary": "\"Due date (soonest first)\" sort",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/03137798778ba6803a63848ef216b64fca154d1d",
+      "linkLabel": "0313779",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-21",
+      "repo": "issuetracker-app",
+      "summary": "Download filtered issues as Markdown",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/e8da01cfa81059d5e9871c59e85c44688e0e7d33",
+      "linkLabel": "e8da01c",
+      "fileOnly": false
+    },
+    {
+      "id": "ISS-22",
+      "repo": "issuetracker-app",
+      "summary": "\"Title (A to Z)\" sort option",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/issuetracker-app/commit/ad21f77397370a9c07a0d6280a3841eca0b37935",
+      "linkLabel": "ad21f77",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-27",
+      "repo": "oee-dashboard-demo",
+      "summary": "CSV export of line overview",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/f9bac480260208b1a71a6ffca2830223b29fff5a",
+      "linkLabel": "f9bac48",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-28",
+      "repo": "oee-dashboard-demo",
+      "summary": "Historie summary strip",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/decada171abe731a157ed89f49de508476b64016",
+      "linkLabel": "decada1",
+      "fileOnly": false
+    },
+    {
+      "id": "OEE-29",
+      "repo": "oee-dashboard-demo",
+      "summary": "Copy Historie as Markdown",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/oee-dashboard-demo/commit/b115c4d02e5a4282276bc11b8e93d92e52a99347",
+      "linkLabel": "b115c4d",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-22",
+      "repo": "quiz-app",
+      "summary": "Expandable \"Review missed questions\" list on Results",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/ef8bfdb570ae9e25433c02e5b149ed85fe8f26db",
+      "linkLabel": "ef8bfdb",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-23",
+      "repo": "quiz-app",
+      "summary": "Progress strip on the deck picker",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/cf538314a4abbbf7e3aaf17a6d50862e283496bf",
+      "linkLabel": "cf53831",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-24",
+      "repo": "quiz-app",
+      "summary": "Search box on the deck picker",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/0c9bf5a96f81e21f389ebe476b126ad944d37a1a",
+      "linkLabel": "0c9bf5a",
+      "fileOnly": false
+    },
+    {
+      "id": "QUIZ-25",
+      "repo": "quiz-app",
+      "summary": "Clear button for the deck search",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/quiz-app/commit/3f80c51bbef7fdd40ab7150fd14501006cf36622",
+      "linkLabel": "3f80c51",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-20",
+      "repo": "schichtlohn-check",
+      "summary": "Year-to-date pay totals strip on PayPage",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/504b85b62b6ae9aaab20c0a89872bbbb099e5e3b",
+      "linkLabel": "504b85b",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-21",
+      "repo": "schichtlohn-check",
+      "summary": "Compared with previous month line on PayPage",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/5f59c15a499d6adc1e581e2a6f1a54ad1c5cee21",
+      "linkLabel": "5f59c15",
+      "fileOnly": false
+    },
+    {
+      "id": "SL-22",
+      "repo": "schichtlohn-check",
+      "summary": "Expandable month-by-month table under the year-to-date strip",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/schichtlohn-check/commit/e6eb402abd99010cb700efd2c19fc9e501812e07",
+      "linkLabel": "e6eb402",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-23",
+      "repo": "track-trainer",
+      "summary": "Animal list search synced to URL (?q=)",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/3422da478f28a67dd7149f21b5288a81afe88654",
+      "linkLabel": "3422da4",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-24",
+      "repo": "track-trainer",
+      "summary": "Review missed prints on the quiz result screen",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/370033d5bc2145f8ebadb6e803028e712304cf01",
+      "linkLabel": "370033d",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-25",
+      "repo": "track-trainer",
+      "summary": "Previous and Next buttons on the animal card",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/f0f5476e124c5e9f614e2cbce739477d1d588c80",
+      "linkLabel": "f0f5476",
+      "fileOnly": false
+    },
+    {
+      "id": "TT-26",
+      "repo": "track-trainer",
+      "summary": "Download progress as Markdown",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/track-trainer/commit/16296789e3a19b3f4c035b3c268ce579c298d684",
+      "linkLabel": "1629678",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-20",
+      "repo": "WeatherReact",
+      "summary": "Week summary strip (min/max, average, rainy days)",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/946ff9b3d1c89021db60366ba46031c93bf0c0fc",
+      "linkLabel": "946ff9b",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-21",
+      "repo": "WeatherReact",
+      "summary": "Hourly summary for the selected day",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/c903b9ac892ab9af70566dd234cddd1b03565d3e",
+      "linkLabel": "c903b9a",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-22",
+      "repo": "WeatherReact",
+      "summary": "Clear recent cities button",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/e9ebf0bc43a9b147c94babb73998596f0676dd73",
+      "linkLabel": "e9ebf0b",
+      "fileOnly": false
+    },
+    {
+      "id": "WX-23",
+      "repo": "WeatherReact",
+      "summary": "Remove one city from Recent cities",
+      "date": "2026-12-24",
+      "week": "2026-W52",
+      "url": "https://github.com/ali1129js/WeatherReact/commit/04acfdf595324613eb2535d32976a04bcaee8f9d",
+      "linkLabel": "04acfdf",
+      "fileOnly": false
     }
   ],
   "plans": {
     "next": [
       {
-        "id": "CN-04",
-        "repo": "council-of-eight",
-        "size": "L",
-        "summary": "Card UI"
-      },
-      {
-        "id": "CN-07",
-        "repo": "council-of-eight",
+        "id": "CK-20",
+        "repo": "contact-keeper",
         "size": "S",
-        "summary": "e2e: axe and overflow in both themes"
+        "summary": "Clear filters button for text and type filter"
       },
       {
-        "id": "CN-10",
-        "repo": "council-of-eight",
-        "size": "",
-        "summary": "Add Housel's birth year from a checked source"
+        "id": "SL-23",
+        "repo": "schichtlohn-check",
+        "size": "S",
+        "summary": "\"Today\" button in the month navigation"
       },
       {
-        "id": "TT-03",
-        "repo": "track-trainer",
-        "size": "L",
-        "summary": "More animals (hare, squirrel, otter, red deer, birds)"
+        "id": "OEE-30",
+        "repo": "oee-dashboard-demo",
+        "size": "S",
+        "summary": "Download KPI summary as .md on Übersicht"
       },
       {
-        "id": "TT-04",
-        "repo": "track-trainer",
-        "size": "M",
-        "summary": "Print-size ruler and measure helper"
+        "id": "WX-24",
+        "repo": "WeatherReact",
+        "size": "S",
+        "summary": "Copy forecast as Markdown"
+      },
+      {
+        "id": "QUIZ-26",
+        "repo": "quiz-app",
+        "size": "S",
+        "summary": "\"Only decks with missed questions\" filter on the deck picker"
       }
     ],
     "later": [
       {
-        "id": "TT-05",
-        "repo": "track-trainer",
-        "size": "M",
-        "summary": "Trail-pattern diagrams"
-      },
-      {
-        "id": "TT-07",
-        "repo": "track-trainer",
-        "size": "M",
-        "summary": "Accessibility pass"
-      },
-      {
-        "id": "CN-12",
-        "repo": "council-of-eight",
+        "id": "APP-29",
+        "repo": "applicant-pipeline",
         "size": "S",
-        "summary": "Guardrail check on answers"
+        "summary": "mailto link and copy for the applicant email in the drawer"
+      },
+      {
+        "id": "ISS-23",
+        "repo": "issuetracker-app",
+        "size": "S",
+        "summary": "\"Mark done\" / \"Reopen\" button on each issue"
       }
     ],
     "needsDecision": [
-      {
-        "id": "PF-07",
-        "repo": "portfolio",
-        "size": "S",
-        "summary": "Add the OEE dashboard as a card"
-      },
       {
         "id": "SL-06",
         "repo": "schichtlohn-check",
@@ -1515,16 +3871,10 @@
         "summary": "Document-AI engine"
       },
       {
-        "id": "CN-05",
+        "id": "CN-10",
         "repo": "council-of-eight",
-        "size": "M",
-        "summary": "Gemini serverless function"
-      },
-      {
-        "id": "CN-08",
-        "repo": "council-of-eight",
-        "size": "M",
-        "summary": "Vercel free deploy, README and LEARN.md"
+        "size": "S",
+        "summary": "Add Housel's birth year from a checked source"
       },
       {
         "id": "TT-08",
@@ -1540,119 +3890,28 @@
         "repo": "issuetracker-app",
         "needsDecision": false,
         "summary": "390 px mobile screenshot in README"
-      },
-      {
-        "id": "ISS-02",
-        "repo": "issuetracker-app",
-        "needsDecision": false,
-        "summary": "JSON backup: export and import"
-      },
-      {
-        "id": "ISS-03",
-        "repo": "issuetracker-app",
-        "needsDecision": false,
-        "summary": "Sort control (status, newest, priority)"
-      },
-      {
-        "id": "ISS-04",
-        "repo": "issuetracker-app",
-        "needsDecision": false,
-        "summary": "`updatedAt` on create and edit"
-      },
-      {
-        "id": "ISS-05",
-        "repo": "issuetracker-app",
-        "needsDecision": false,
-        "summary": "Keyboard shortcut to start a new issue"
-      },
-      {
-        "id": "ISS-06",
-        "repo": "issuetracker-app",
-        "needsDecision": true,
-        "summary": "Schema and storage for optional Assigned and Due"
-      },
-      {
-        "id": "ISS-07",
-        "repo": "issuetracker-app",
-        "needsDecision": true,
-        "summary": "Form, list and overdue filter"
-      },
-      {
-        "id": "WX-01",
-        "repo": "WeatherReact",
-        "needsDecision": false,
-        "summary": "README live link and LEARN.md"
-      },
-      {
-        "id": "WX-02",
-        "repo": "WeatherReact",
-        "needsDecision": false,
-        "summary": "Gloss themes, remove High contrast, add motion toggle (Ali 25.11.2026: never high-contrast)"
-      },
-      {
-        "id": "WX-07",
-        "repo": "WeatherReact",
-        "needsDecision": true,
-        "summary": "Set the GitHub default branch to `master`"
-      },
-      {
-        "id": "WX-04",
-        "repo": "WeatherReact",
-        "needsDecision": false,
-        "summary": "Hourly strip for the selected day"
-      },
-      {
-        "id": "WX-05",
-        "repo": "WeatherReact",
-        "needsDecision": false,
-        "summary": "Precipitation and sunrise/sunset on the current card"
-      },
-      {
-        "id": "WX-06",
-        "repo": "WeatherReact",
-        "needsDecision": false,
-        "summary": "Remember a home city"
       }
     ]
   },
   "openDecisions": [
-    {
-      "id": "PF-07",
-      "title": "Choose a slot for the OEE dashboard card",
-      "detail": "Featured and Rebuilt are both full. Swap one card, add a seventh Rebuilt card, or pick another slot."
-    },
     {
       "id": "SL-06",
       "title": "Agree size and host for the Document-AI engine",
       "detail": "About 264 MB of self-hosted model files. It may not fit a free Vercel plan. Do not start until size and host are agreed."
     },
     {
-      "id": "CN-05",
-      "title": "Go-ahead for a Gemini serverless function on council-of-eight",
-      "detail": "Would call an external model from a free-plan function. Do not start until this is agreed."
-    },
-    {
-      "id": "CN-08",
-      "title": "Go-ahead to deploy council-of-eight on a Vercel free plan",
-      "detail": "Includes the README and LEARN.md with the live link. Do not create the project until it is agreed."
+      "id": "CN-10",
+      "title": "Add Housel's birth year from a checked source",
+      "detail": "This card is flagged for a decision before work starts."
     },
     {
       "id": "TT-08",
       "title": "Agree whether track-trainer should add photo recognition",
       "detail": "Would need a model or an API, may have a cost, and would send a photo of a real place off the device."
-    },
-    {
-      "id": "ISS-06",
-      "title": "Optional Assigned and Due fields on the Issue Tracker",
-      "detail": "ISS-06 and ISS-07 need a decision first. They are in the detailed backlog file, not on the board."
-    },
-    {
-      "id": "WX-07",
-      "title": "Set the WeatherReact default branch to master",
-      "detail": "The GitHub default is still gh-pages; the code is on master. speedtyping-app has the same default-branch pattern."
     }
   ],
   "notes": [
+    "Week 52 (21 Dec to 27 Dec 2026) is still in progress as of 24 December 2026 (Europe/Berlin).",
     "ISO weeks run Monday to Sunday in Europe/Berlin. Numbered cards start on 19 November 2026. Monday 16 to Wednesday 18 November (the first three days of week 47) have no numbered cards.",
     "Some early completed cards are recorded from the detailed backlog file and are no longer on the project board: TYP-01, OEE-01, CK-01, ISS-01, OEE-02, QUIZ-01, TYP-03, BR-03, MOV-02, OEE-03, PLN-01, WX-03.",
     "Some open follow-up cards for issuetracker-app and WeatherReact are in the detailed backlog file but not on the project board. The board is the source of truth for daily order.",

@@ -128,7 +128,7 @@ export function App() {
           <div>
             <p className="metric-value">{data.stats.completedCards}</p>
             <p className="metric-label">Completed cards</p>
-            <p className="metric-detail">Public personal repos, two ISO weeks</p>
+            <p className="metric-detail">Public personal repos, {data.weeks.length} ISO weeks</p>
           </div>
           <div>
             <p className="metric-value">{data.stats.openOnBoard}</p>

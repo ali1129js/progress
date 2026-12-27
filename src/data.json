@@ -1,14 +1,14 @@
 {
-  "asOf": "2026-12-27T14:40",
+  "asOf": "2026-12-27T15:38",
   "asOfLabel": "27 December 2026, Europe/Berlin",
   "timezone": "Europe/Berlin",
   "stats": {
     "completedCards": 414,
-    "openOnBoard": 13,
-    "unflagged": 11,
-    "needsDecision": 1,
+    "openOnBoard": 58,
+    "unflagged": 49,
+    "needsDecision": 8,
     "crt": 1,
-    "publicCommits": 488
+    "publicCommits": 489
   },
   "weeks": [
     {
@@ -68,7 +68,7 @@
       "monday": "2026-12-21",
       "sunday": "2026-12-27",
       "cards": 201,
-      "commits": 205,
+      "commits": 206,
       "inProgress": true
     }
   ],
@@ -299,7 +299,7 @@
       "date": "2026-12-27",
       "label": "27.12",
       "cards": 26,
-      "commits": 26
+      "commits": 27
     }
   ],
   "cards": [
@@ -4513,6 +4513,234 @@
         "repo": "schichtlohn-check",
         "size": "S",
         "summary": "Recover base hours when OCR misreads Normalstunden"
+      },
+      {
+        "id": "SL-32",
+        "repo": "schichtlohn-check",
+        "size": "S",
+        "summary": "Verify 2027 pay data against public sources"
+      },
+      {
+        "id": "APF-17",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Add a landlord area with properties and rental units"
+      },
+      {
+        "id": "SL-42",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Run browser tests and checks in GitHub Actions"
+      },
+      {
+        "id": "CK-28",
+        "repo": "contact-keeper",
+        "size": "S",
+        "summary": "Run client and server checks in GitHub Actions"
+      },
+      {
+        "id": "HND-01",
+        "repo": "",
+        "size": "M",
+        "summary": "Create the handover app and load OEE dashboard CSV files"
+      },
+      {
+        "id": "SL-33",
+        "repo": "schichtlohn-check",
+        "size": "L",
+        "summary": "Calculate each month with the tariff rate valid on that day"
+      },
+      {
+        "id": "APF-18",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "One editable file per rental unit"
+      },
+      {
+        "id": "ISS-30",
+        "repo": "issuetracker-app",
+        "size": "S",
+        "summary": "Keep the due date filter in the URL"
+      },
+      {
+        "id": "HND-02",
+        "repo": "",
+        "size": "S",
+        "summary": "Calculate shift facts from the loaded CSV"
+      },
+      {
+        "id": "SL-34",
+        "repo": "schichtlohn-check",
+        "size": "L",
+        "summary": "Advance the Branchenzuschlag from the assignment start date"
+      },
+      {
+        "id": "APF-19",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Upload photos and documents to a property or unit"
+      },
+      {
+        "id": "QUIZ-34",
+        "repo": "quiz-app",
+        "size": "S",
+        "summary": "Keep an unfinished quiz when the header logo is clicked"
+      },
+      {
+        "id": "SL-35",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Calculate the Erfahrungszuschlag for longer assignments"
+      },
+      {
+        "id": "APF-20",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Export and restore a complete backup"
+      },
+      {
+        "id": "HND-03",
+        "repo": "",
+        "size": "M",
+        "summary": "Create a rule-based handover draft in demo mode"
+      },
+      {
+        "id": "SL-36",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Recover net pay when summary labels are split across lines"
+      },
+      {
+        "id": "APF-21",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Copy-ready listings for ImmoScout24 and Kleinanzeigen"
+      },
+      {
+        "id": "WX-32",
+        "repo": "WeatherReact",
+        "size": "M",
+        "summary": "Add browser tests for searching and viewing a forecast"
+      },
+      {
+        "id": "SL-37",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Flag misread money amounts instead of marking them certain"
+      },
+      {
+        "id": "APF-22",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Record enquiries and schedule viewings"
+      },
+      {
+        "id": "ISS-31",
+        "repo": "issuetracker-app",
+        "size": "M",
+        "summary": "Add browser tests for creating, filtering and restoring issues"
+      },
+      {
+        "id": "SL-38",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Review, correct and undo settings detected from a payslip"
+      },
+      {
+        "id": "APF-23",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Take applications for a specific rental unit"
+      },
+      {
+        "id": "HND-05",
+        "repo": "",
+        "size": "M",
+        "summary": "Edit and approve or reject the handover draft"
+      },
+      {
+        "id": "APP-37",
+        "repo": "applicant-pipeline",
+        "size": "M",
+        "summary": "Warn when the applicant board cannot be saved or read"
+      },
+      {
+        "id": "SL-39",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Match a payslip to its tariff group and finish setup in one preview"
+      },
+      {
+        "id": "APF-24",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Record and finalise tenancies without overlapping rentals"
+      },
+      {
+        "id": "HND-06",
+        "repo": "",
+        "size": "S",
+        "summary": "Keep an audit log of every handover step"
+      },
+      {
+        "id": "SL-40",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Download and restore an optional encrypted backup"
+      },
+      {
+        "id": "APF-25",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Record Nebenkosten and calculate a draft statement"
+      },
+      {
+        "id": "WX-33",
+        "repo": "WeatherReact",
+        "size": "M",
+        "summary": "Open the exact city from a shared weather link"
+      },
+      {
+        "id": "SL-41",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Track the working time account across months"
+      },
+      {
+        "id": "APF-28",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Generate and print rental contracts from tenancies"
+      },
+      {
+        "id": "HND-07",
+        "repo": "",
+        "size": "S",
+        "summary": "Export the approved handover as Markdown or print"
+      },
+      {
+        "id": "CK-29",
+        "repo": "contact-keeper",
+        "size": "M",
+        "summary": "Search and filter across all contacts"
+      },
+      {
+        "id": "APF-27",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Add numbered attachments and an inventory to a contract"
+      },
+      {
+        "id": "PRG-04",
+        "repo": "progress",
+        "size": "S",
+        "summary": "Fix the critical and medium test dependency vulnerabilities"
+      },
+      {
+        "id": "APF-26",
+        "repo": "tenant-application",
+        "size": "M",
+        "summary": "Record and print move-in and move-out handover protocols"
       }
     ],
     "needsDecision": [
@@ -4521,6 +4749,48 @@
         "repo": "track-trainer",
         "size": "L",
         "summary": "Photo recognition (needs a model or API)"
+      },
+      {
+        "id": "KIT-01",
+        "repo": "",
+        "size": "M",
+        "summary": "Publish the reviewed bilingual AI guide on GitHub Pages"
+      },
+      {
+        "id": "KIT-02",
+        "repo": "",
+        "size": "M",
+        "summary": "Generate printable handouts and a downloadable training pack"
+      },
+      {
+        "id": "HND-04",
+        "repo": "",
+        "size": "M",
+        "summary": "Generate one structured handover draft with a server-side model"
+      },
+      {
+        "id": "KIT-03",
+        "repo": "",
+        "size": "M",
+        "summary": "Let participants try the reviewed prompt examples and checklist"
+      },
+      {
+        "id": "KIT-04",
+        "repo": "",
+        "size": "M",
+        "summary": "Show readers when the guide changed and keep earlier versions available"
+      },
+      {
+        "id": "HND-08",
+        "repo": "",
+        "size": "M",
+        "summary": "Deploy the handover demo and test the full flow in a browser"
+      },
+      {
+        "id": "SL-43",
+        "repo": "schichtlohn-check",
+        "size": "M",
+        "summary": "Show an optional Arabic glossary of payslip terms"
       }
     ],
     "crt": [
@@ -4551,6 +4821,41 @@
       "id": "TT-08",
       "title": "Agree whether track-trainer should add photo recognition",
       "detail": "Would need a model or an API, may have a cost, and would send a photo of a real place off the device."
+    },
+    {
+      "id": "KIT-01",
+      "title": "Publish the reviewed bilingual AI guide on GitHub Pages",
+      "detail": "This card is flagged for a decision before work starts."
+    },
+    {
+      "id": "KIT-02",
+      "title": "Generate printable handouts and a downloadable training pack",
+      "detail": "This card is flagged for a decision before work starts."
+    },
+    {
+      "id": "HND-04",
+      "title": "Generate one structured handover draft with a server-side model",
+      "detail": "This card is flagged for a decision before work starts."
+    },
+    {
+      "id": "KIT-03",
+      "title": "Let participants try the reviewed prompt examples and checklist",
+      "detail": "This card is flagged for a decision before work starts."
+    },
+    {
+      "id": "KIT-04",
+      "title": "Show readers when the guide changed and keep earlier versions available",
+      "detail": "This card is flagged for a decision before work starts."
+    },
+    {
+      "id": "HND-08",
+      "title": "Deploy the handover demo and test the full flow in a browser",
+      "detail": "This card is flagged for a decision before work starts."
+    },
+    {
+      "id": "SL-43",
+      "title": "Show an optional Arabic glossary of payslip terms",
+      "detail": "This card is flagged for a decision before work starts."
     },
     {
       "id": "SL-06",
